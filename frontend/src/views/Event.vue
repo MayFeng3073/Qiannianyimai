@@ -740,7 +740,7 @@ watch(impacts, () => {
 <template>
   <div class="min-h-screen bg-[#F8F6F2] relative" v-if="hasData">
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -748,8 +748,8 @@ watch(impacts, () => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/timeline')">中国历史</span>
@@ -766,18 +766,18 @@ watch(impacts, () => {
 
     <BackButton :fallback="backFallback" />
 
-    <section class="relative px-8 py-12 overflow-hidden">
+    <section class="relative px-4 sm:px-8 py-12 overflow-hidden">
       <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-12 gap-8 items-center" style="min-height: 440px;">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center" style="min-height: 440px;">
           <!-- Left: Content -->
-          <div class="col-span-7">
-            <div class="flex items-center gap-3 mb-5">
+          <div class="col-span-1 lg:col-span-7">
+            <div class="flex flex-wrap items-center gap-3 mb-5">
               <span class="px-3 py-1 text-xs bg-[#C34739]/10 text-[#C34739] border border-[#C34739]/20 rounded-full font-medium">{{ event!.event_type }}</span>
               <span class="px-3 py-1 text-xs bg-[#355C5A]/8 text-[#355C5A] border border-[#355C5A]/20 rounded-full cursor-pointer hover:bg-[#355C5A]/15" @click="navigateToDynasty">{{ event!.dynasty }}</span>
               <span v-if="event!.location" class="px-3 py-1 text-xs bg-[#D8B26A]/10 text-[#8B5A2B] border border-[#D8B26A]/20 rounded-full">{{ event!.location }}</span>
             </div>
 
-            <h1 class="font-calligraphy text-6xl md:text-7xl text-[#2C2C2C] tracking-wider mb-4">{{ event!.name }}</h1>
+            <h1 class="font-calligraphy text-5xl md:text-7xl text-[#2C2C2C] tracking-wider mb-4">{{ event!.name }}</h1>
 
             <div class="flex items-center gap-3 text-[#4A4A3A] mb-5">
               <svg class="w-4 h-4 text-[#D8B26A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -797,16 +797,16 @@ watch(impacts, () => {
           </div>
 
           <!-- Right: Image -->
-          <div class="col-span-5">
+          <div class="col-span-1 lg:col-span-5">
             <div class="relative rounded-xl overflow-hidden border border-[#D8B26A]/20">
               <img
                 v-if="event!.image_url"
                 :src="event!.image_url"
                 :alt="event!.name"
-                class="w-full h-[440px] object-cover object-top"
+                class="w-full h-[280px] lg:h-[440px] object-cover object-top"
                 @error="(e: any) => { e.target.src = '/images/placeholder-ink.svg'; e.target.onerror = null }"
               />
-              <div v-else class="w-full h-[440px] bg-gradient-to-br from-[#D8B26A]/25 to-[#355C5A]/20 flex items-center justify-center">
+              <div v-else class="w-full h-[280px] lg:h-[440px] bg-gradient-to-br from-[#D8B26A]/25 to-[#355C5A]/20 flex items-center justify-center">
                 <span class="font-calligraphy text-6xl text-[#2C2C2C]/30">{{ event!.name.charAt(0) }}</span>
               </div>
             </div>
@@ -817,10 +817,10 @@ watch(impacts, () => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14">
+    <section class="px-4 sm:px-8 py-14">
       <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-12 gap-10">
-          <div class="col-span-7">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="col-span-1 lg:col-span-7">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
               <span class="w-1 h-7 bg-[#C34739] rounded-full"></span>
               事件经过
@@ -847,7 +847,7 @@ watch(impacts, () => {
             </div>
           </div>
 
-          <div class="col-span-5">
+          <div class="col-span-1 lg:col-span-5">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
               <span class="w-1 h-7 bg-[#355C5A] rounded-full"></span>
               事件背景
@@ -906,7 +906,7 @@ watch(impacts, () => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14 bg-[#F5F2EC]/40">
+    <section class="px-4 sm:px-8 py-14 bg-[#F5F2EC]/40">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center justify-between mb-8">
           <h2 class="font-calligraphy text-2xl text-[#2C2C2C] flex items-center gap-3">
@@ -916,7 +916,7 @@ watch(impacts, () => {
           <span class="text-sm text-[#4A4A3A]/60">点击人物头像可跳转至人物详情页</span>
         </div>
 
-        <div class="grid grid-cols-4 gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div v-if="leaders.length" class="bg-white/60 border border-[#D8B26A]/15 rounded-lg p-5">
             <div class="flex items-center gap-2 mb-4">
               <span class="w-1.5 h-1.5 rounded-full bg-[#C34739]"></span>
@@ -1022,10 +1022,10 @@ watch(impacts, () => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14">
+    <section class="px-4 sm:px-8 py-14">
       <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-12 gap-10">
-          <div class="col-span-7">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="col-span-1 lg:col-span-7">
             <div class="flex items-center justify-between mb-4">
               <h2 class="font-calligraphy text-2xl text-[#2C2C2C] flex items-center gap-3">
                 <span class="w-1 h-7 bg-[#355C5A] rounded-full"></span>
@@ -1192,7 +1192,7 @@ watch(impacts, () => {
             </p>
           </div>
 
-          <div class="col-span-5 flex flex-col">
+          <div class="col-span-1 lg:col-span-5 flex flex-col">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-4 flex items-center gap-3">
               <span class="w-1 h-7 bg-[#C34739] rounded-full"></span>
               历史影响
@@ -1210,16 +1210,16 @@ watch(impacts, () => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14 bg-[#F5F2EC]/40">
+    <section class="px-4 sm:px-8 py-14 bg-[#F5F2EC]/40">
       <div class="max-w-7xl mx-auto">
-        <div class="flex items-center justify-between mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-8">
           <h2 class="font-calligraphy text-2xl text-[#2C2C2C] flex items-center gap-3">
             <span class="w-1 h-7 bg-[#D8B26A] rounded-full"></span>
             历史脉络
           </h2>
           <div class="text-xs text-[#4A4A3A]/50">宏观历史定位 · 点击圆圈跳转</div>
         </div>
-        <div class="bg-white/50 border border-[#D8B26A]/15 rounded-lg p-10 overflow-hidden">
+        <div class="bg-white/50 border border-[#D8B26A]/15 rounded-lg p-4 sm:p-10 overflow-hidden">
           <div class="relative">
             <div class="evolution-line"></div>
             <div class="evolution-nodes" v-if="timeline">
@@ -1274,7 +1274,7 @@ watch(impacts, () => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14">
+    <section class="px-4 sm:px-8 py-14">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center justify-between mb-8">
           <h2 class="font-calligraphy text-2xl text-[#2C2C2C] flex items-center gap-3">
@@ -1295,7 +1295,7 @@ watch(impacts, () => {
           </div>
         </div>
 
-        <div v-if="exploreTab === 'person' && validRelatedPersons.length > 0" class="grid grid-cols-6 gap-4" style="min-height: 340px;">
+        <div v-if="exploreTab === 'person' && validRelatedPersons.length > 0" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4" style="min-height: 340px;">
           <div
             v-for="name in validRelatedPersons"
             :key="name"
@@ -1319,7 +1319,7 @@ watch(impacts, () => {
           </div>
         </div>
 
-        <div v-else-if="exploreTab === 'event'" class="grid grid-cols-4 gap-5" style="min-height: 340px;">
+        <div v-else-if="exploreTab === 'event'" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5" style="min-height: 340px;">
           <div
             v-for="ev in relatedEventsData"
             :key="ev.id"

@@ -595,7 +595,7 @@ const openDailyDynasty = () => {
     <div class="absolute inset-0 paper-texture pointer-events-none"></div>
 
     <header 
-      class="fixed top-0 left-0 right-0 z-50 py-4 px-8 transition-all duration-500" 
+      class="fixed top-0 left-0 right-0 z-50 py-4 px-4 sm:px-8 transition-all duration-500" 
       :class="[
         isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4',
         isScrolled ? 'glass-nav' : ''
@@ -618,7 +618,7 @@ const openDailyDynasty = () => {
           </div>
           <span class="font-calligraphy text-xl text-[#2C2C2C] tracking-widest">千年一脉</span>
         </div>
-        <nav class="flex items-center gap-10">
+        <nav class="flex items-center gap-4 sm:gap-10">
           <span 
             @click="navigateToTimeline"
             class="text-sm text-[#355C5A] cursor-pointer hover:text-[#C34739] transition-colors flex items-center gap-2"
@@ -626,7 +626,7 @@ const openDailyDynasty = () => {
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
             </svg>
-            中国历史
+            <span class="hidden sm:inline">中国历史</span>
           </span>
           <span 
             @click="navigateToFamily"
@@ -635,13 +635,13 @@ const openDailyDynasty = () => {
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
             </svg>
-            我的家族
+            <span class="hidden sm:inline">我的家族</span>
           </span>
         </nav>
       </div>
     </header>
 
-    <section class="relative min-h-screen flex items-center justify-center px-8 overflow-hidden pt-20">
+    <section class="relative min-h-screen flex items-center justify-center px-4 sm:px-8 overflow-hidden pt-20">
       <div class="absolute inset-0">
         <img 
           src="/hero-bg.png"
@@ -657,7 +657,7 @@ const openDailyDynasty = () => {
 
       <div class="relative z-10 max-w-7xl mx-auto text-center w-full">
         <div 
-          class="font-calligraphy text-7xl md:text-9xl mb-6 tracking-wider"
+          class="font-calligraphy text-5xl sm:text-7xl md:text-9xl mb-6 tracking-wider"
           :class="isLoaded ? 'animate-fade-up' : 'opacity-0'"
           style="background: linear-gradient(135deg, #2C2C2C 0%, #355C5A 30%, #4A4A3A 60%, #C34739 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"
         >
@@ -762,7 +762,7 @@ const openDailyDynasty = () => {
       </div>
     </section>
 
-    <section class="py-16 px-8 bg-[#F5F2EC]/30">
+    <section class="py-16 px-4 sm:px-8 bg-[#F5F2EC]/30">
       <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6" data-animate="explore-section">
           <div 
@@ -818,7 +818,7 @@ const openDailyDynasty = () => {
       </div>
     </section>
 
-    <section class="py-12 px-8">
+    <section class="py-12 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto">
         <div class="text-center mb-8" data-animate="continue-header">
           <h2 class="font-calligraphy text-3xl text-[#355C5A] mb-2">继续探索</h2>
@@ -837,7 +837,6 @@ const openDailyDynasty = () => {
                 </svg>
                 <span class="text-sm font-medium text-[#2C2C2C]">今日历史</span>
               </div>
-              <button @click="navigateToTimeline" class="text-xs text-[#4A4A3A]/60 hover:text-[#355C5A]">更多</button>
             </div>
             <div class="p-4 flex flex-col flex-1">
               <div class="h-36 rounded-md overflow-hidden mb-3">
@@ -868,7 +867,6 @@ const openDailyDynasty = () => {
                 </svg>
                 <span class="text-sm font-medium text-[#2C2C2C]">热门人物</span>
               </div>
-              <button @click="navigateToTimeline" class="text-xs text-[#4A4A3A]/60 hover:text-[#355C5A]">更多</button>
             </div>
             <div class="p-4 flex flex-col flex-1">
               <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-3">
@@ -886,7 +884,7 @@ const openDailyDynasty = () => {
                     <span class="text-xs text-[#4A4A3A]/60">{{ person.s.split(' · ')[0] }}</span>
                   </div>
                 </div>
-                <div v-if="!hotPersons.length" class="col-span-4 py-10 text-center text-sm text-[#4A4A3A]/50">
+                <div v-if="!hotPersons.length" class="col-span-2 md:col-span-4 py-10 text-center text-sm text-[#4A4A3A]/50">
                   人物数据加载中…
                 </div>
               </div>
@@ -905,7 +903,6 @@ const openDailyDynasty = () => {
                 </svg>
                 <span class="text-sm font-medium text-[#2C2C2C]">为你推荐</span>
               </div>
-              <button @click="navigateToTimeline" class="text-xs text-[#4A4A3A]/60 hover:text-[#355C5A]">更多</button>
             </div>
             <div class="p-4 flex flex-col flex-1">
               <div class="h-36 rounded-md overflow-hidden mb-3">
@@ -928,7 +925,7 @@ const openDailyDynasty = () => {
       </div>
     </section>
 
-    <section class="py-12 px-8 bg-[#F5F2EC]/50">
+    <section class="py-12 px-4 sm:px-8 bg-[#F5F2EC]/50">
       <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5" data-animate="statistics">
           <div 
@@ -998,7 +995,7 @@ const openDailyDynasty = () => {
       </div>
     </section>
 
-    <footer class="py-10 px-8 relative overflow-hidden bg-[#2C2C2C]/5">
+    <footer class="py-10 px-4 sm:px-8 relative overflow-hidden bg-[#2C2C2C]/5">
       <div class="absolute inset-0 opacity-15">
         <img 
           src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20ink%20wash%20painting%20mountains%20river%20minimal%20traditional%20style&image_size=landscape_16_9"

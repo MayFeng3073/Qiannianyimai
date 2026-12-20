@@ -166,7 +166,7 @@ function computePath() {
   }
   if (!pts.length) { pathD.value = ''; return }
   // 折返曲线沿容器左右边缘留白 lane 走「U型括号」绕行，绝不横穿圆点下方的年份/卡片文字
-  const LANE = 16 // 折返竖向 lane 距容器左右边缘的距离（需与容器 px-8 留白匹配）
+  const LANE = 16 // 折返竖向 lane 距容器左右边缘的距离（需与容器 px-4 sm:px-8 留白匹配）
   const R = 10    // 折返圆角半径
   let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`
   for (let i = 1; i < pts.length; i++) {
@@ -231,7 +231,7 @@ watch(() => route.params.id, () => { load() })
     <template v-if="member && loaded">
       <!-- 顶部导航（统一面包屑） -->
       <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-        <div class="max-w-6xl mx-auto px-8 py-3 flex items-center">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8 py-3 flex items-center">
           <div class="flex items-center gap-6">
             <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
               <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -239,8 +239,8 @@ watch(() => route.params.id, () => { load() })
               </div>
               <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
             </div>
-            <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-            <div class="text-sm text-[#4A4A3A]/60">
+            <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+            <div class="hidden md:block text-sm text-[#4A4A3A]/60">
               <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
               <span class="mx-1.5 text-[#D8B26A]/40">›</span>
               <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/family')">家族记忆</span>
@@ -251,10 +251,10 @@ watch(() => route.params.id, () => { load() })
         </div>
       </nav>
 
-      <div class="max-w-6xl mx-auto px-8 pt-8">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 pt-8">
 
         <!-- 人物信息头（紧凑左右布局 · 编辑档案在右上角） -->
-        <section class="relative flex items-center gap-8 pb-7 pr-36">
+        <section class="relative flex flex-wrap sm:flex-nowrap sm:items-center gap-5 sm:gap-8 pb-4 sm:pb-7 sm:pr-36">
           <div class="relative shrink-0">
             <div
               class="w-24 h-24 rounded-full flex items-center justify-center text-white shadow-lg ring-4 ring-white/70"
@@ -289,7 +289,7 @@ watch(() => route.params.id, () => { load() })
             <p v-else class="mt-3 text-sm text-[#4A4A3A]/45 font-serif">这位家人的故事还没有被记录，点击右上角「编辑档案」补全他的人生轨迹。</p>
           </div>
           <button
-            class="absolute top-1 right-0 px-4 py-1.5 rounded-full bg-dai-blue text-white text-sm hover:bg-dai-blue/85 transition-colors"
+            class="static sm:absolute sm:top-1 sm:right-0 self-start px-4 py-1.5 rounded-full bg-dai-blue text-white text-sm hover:bg-dai-blue/85 transition-colors"
             @click="router.push(`/family/member/${member.id}/edit`)"
           >编辑档案</button>
         </section>
@@ -318,7 +318,7 @@ watch(() => route.params.id, () => { load() })
               还没有人生经历记录
             </div>
             <!-- 蛇形S型连贯曲线时间轴：SVG 动态绘制完整曲线，节点间无缝衔接 -->
-            <div v-else ref="tlContainer" class="relative px-8 pt-3 pb-4">
+            <div v-else ref="tlContainer" class="relative px-4 sm:px-8 pt-3 pb-4">
               <svg v-if="pathD" class="absolute inset-0 w-full h-full pointer-events-none">
                 <path :d="pathD" fill="none" stroke="#C34739" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" />
               </svg>

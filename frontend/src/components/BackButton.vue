@@ -22,7 +22,7 @@ const goBack = () => {
 </script>
 
 <template>
-  <div class="px-8 pt-4">
+  <div class="px-4 sm:px-8 pt-4">
     <div class="mx-auto" :class="maxWidth">
       <button
         type="button"

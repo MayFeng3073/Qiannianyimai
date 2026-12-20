@@ -649,7 +649,7 @@ onUnmounted(() => {
 
     <!-- ====== Navigation Bar (same as Person.vue) ====== -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -657,8 +657,8 @@ onUnmounted(() => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/timeline')">中国历史</span>
@@ -674,7 +674,7 @@ onUnmounted(() => {
     </nav>
 
     <!-- 返回按钮 -->
-    <div class="max-w-7xl mx-auto px-8 pt-2 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 pt-2 bg-transparent">
       <button
         @click="goBack"
         class="flex items-center gap-2 text-base text-white/90 hover:text-white transition-colors group drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]"
@@ -687,16 +687,16 @@ onUnmounted(() => {
     </div>
 
     <!-- ====== Section 1: Hero (same grid as Person.vue) ====== -->
-    <section class="relative py-16 px-8" style="min-height: 580px;">
+    <section class="relative py-12 md:py-16 px-4 sm:px-8 md:min-h-[580px] overflow-hidden">
       <div class="absolute top-0 left-1/3 w-[500px] h-[180px] bg-gradient-to-b from-[#D8B26A]/12 to-transparent rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-0 right-0 w-72 h-72 bg-[#355C5A]/5 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-10 left-10 w-56 h-56 bg-[#C34739]/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto relative z-10">
-        <div class="grid grid-cols-12 gap-10 items-center">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-center">
           <!-- Person Image -->
-          <div class="col-span-5">
-            <div class="w-full aspect-[3/4] rounded-md overflow-hidden shadow-xl border border-[#D8B26A]/20 relative">
+          <div class="col-span-1 md:col-span-5">
+            <div class="w-full max-w-[240px] mx-auto md:max-w-none aspect-[3/4] rounded-md overflow-hidden shadow-xl border border-[#D8B26A]/20 relative">
               <div class="absolute inset-0 bg-gradient-to-br from-[#D8B26A]/25 to-[#355C5A]/20 flex items-center justify-center">
                 <span class="font-calligraphy text-8xl text-[#2C2C2C]/30">{{ person!.name.charAt(0) }}</span>
               </div>
@@ -710,13 +710,13 @@ onUnmounted(() => {
           </div>
 
           <!-- Person Info -->
-          <div class="col-span-7">
-            <div class="flex items-baseline gap-4 mb-4">
-              <h1 class="font-calligraphy text-6xl md:text-7xl text-[#2C2C2C] tracking-wider">{{ person!.name }}</h1>
+          <div class="col-span-1 md:col-span-7">
+            <div class="flex flex-wrap items-baseline gap-4 mb-4">
+              <h1 class="font-calligraphy text-5xl md:text-7xl text-[#2C2C2C] tracking-wider">{{ person!.name }}</h1>
               <span class="text-xl text-[#4A4A3A] font-light" v-if="person!.courtesy_name">字 {{ person!.courtesy_name }}</span>
             </div>
 
-            <div class="flex items-center gap-4 text-base text-[#4A4A3A] mb-4">
+            <div class="flex flex-wrap items-center gap-4 text-base text-[#4A4A3A] mb-4">
               <span>{{ person!.dynasty }}</span>
               <span class="w-1 h-1 rounded-full bg-[#D8B26A]/50"></span>
               <span>{{ person!.occupations?.[0] || '历史人物' }}</span>
@@ -732,7 +732,7 @@ onUnmounted(() => {
             </div>
 
             <!-- Birth year & Birthplace -->
-            <div class="flex items-center gap-4 text-sm text-[#4A4A3A]/60 mb-5">
+            <div class="flex flex-wrap items-center gap-4 text-sm text-[#4A4A3A]/60 mb-5">
               <div class="flex items-center gap-2">
                 <svg class="w-4 h-4 text-[#D8B26A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
@@ -765,7 +765,7 @@ onUnmounted(() => {
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
     <!-- ====== Section 2: Story + Relationship (Improved Aesthetics) ====== -->
-    <section class="relative px-8 py-14">
+    <section class="relative px-4 sm:px-8 py-14">
       <!-- Decorative background blobs -->
       <div class="absolute top-0 right-0 w-80 h-80 bg-[#D8B26A]/4 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-0 left-0 w-64 h-64 bg-[#355C5A]/3 rounded-full blur-3xl pointer-events-none"></div>

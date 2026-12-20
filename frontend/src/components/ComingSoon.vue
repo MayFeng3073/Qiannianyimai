@@ -16,7 +16,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="min-h-screen bg-rice-white relative flex items-center justify-center px-8">
+  <div class="min-h-screen bg-rice-white relative flex items-center justify-center px-4 sm:px-8">
     <div class="absolute inset-0 paper-texture pointer-events-none"></div>
     <div class="absolute inset-0 ink-wash-bg pointer-events-none"></div>
     

@@ -99,7 +99,7 @@ const navigateToEvent = (id: number) => {
 
     <!-- Navigation -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -107,8 +107,8 @@ const navigateToEvent = (id: number) => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60" v-if="dynasty">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60" v-if="dynasty">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/timeline')">中国历史</span>
@@ -126,7 +126,7 @@ const navigateToEvent = (id: number) => {
     
 
     <!-- Header -->
-    <section class="pt-8 pb-8 px-8">
+    <section class="pt-8 pb-8 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto">
         <div 
           class="mb-6"
@@ -143,10 +143,10 @@ const navigateToEvent = (id: number) => {
     </section>
 
     <!-- Wave Timeline -->
-    <section class="px-8 pb-20">
+    <section class="px-4 sm:px-8 pb-20">
       <div class="max-w-7xl mx-auto relative">
         <!-- Central Wavy Line (SVG) -->
-        <div class="absolute left-1/2 top-0 bottom-0" :style="{ width: (WAVE_AMPLITUDE * 2 + 40) + 'px', transform: 'translateX(-50%)' }">
+        <div class="hidden sm:block absolute left-1/2 top-0 bottom-0" :style="{ width: (WAVE_AMPLITUDE * 2 + 40) + 'px', transform: 'translateX(-50%)' }">
           <svg
             :width="WAVE_AMPLITUDE * 2 + 40"
             :height="totalHeight"
@@ -190,14 +190,14 @@ const navigateToEvent = (id: number) => {
           class="relative flex items-center"
           :class="isLoaded ? 'animate-fade-up' : 'opacity-0'"
           :style="{
-            height: (CARD_HEIGHT + CARD_GAP) + 'px',
+            minHeight: (CARD_HEIGHT + CARD_GAP) + 'px',
             marginTop: index === 0 ? '30px' : '0',
-            animationDelay: isLoaded ? `${index * 0.12}s` : '0s'
+            animationDelay: isLoaded ? `${Math.min(index, 10) * 0.06}s` : '0s'
           }"
         >
           <!-- Connection dot on wave -->
           <div
-            class="absolute left-1/2 z-20"
+            class="hidden sm:block absolute left-1/2 z-20"
             :style="{
               top: '50%',
               transform: `translate(-50%, -50%) translateX(${getWaveX(getEventY(index))}px)`,
@@ -213,14 +213,14 @@ const navigateToEvent = (id: number) => {
 
           <!-- Left card (even index) -->
           <template v-if="index % 2 === 0">
-            <div class="flex-1 pr-20 flex justify-end">
+            <div class="flex-1 pr-0 sm:pr-20 flex justify-end">
               <div
                 @click="navigateToEvent(evt.id)"
                 class="glass-card relative rounded-2xl p-6 hover-card cursor-pointer group w-full max-w-md transition-all duration-300 hover:-translate-y-1"
                 style="background: linear-gradient(135deg, rgba(255,255,255,0.7), rgba(248,246,242,0.9)); border: 1px solid rgba(216,178,106,0.25);"
               >
                 <!-- Connector line from card to dot -->
-                <div class="absolute top-1/2 w-6 h-px -translate-y-1/2 bg-gradient-to-l from-[#D8B26A]/40 to-transparent" style="right: -1.5rem;"></div>
+                <div class="hidden sm:block absolute top-1/2 w-6 h-px -translate-y-1/2 bg-gradient-to-l from-[#D8B26A]/40 to-transparent" style="right: -1.5rem;"></div>
 
                 <div class="flex items-start justify-between mb-3">
                   <div>
@@ -236,7 +236,7 @@ const navigateToEvent = (id: number) => {
                   {{ evt.summary }}
                 </p>
                 
-                <div class="flex items-center gap-4 text-xs text-[#4A4A3A]/50">
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#4A4A3A]/50">
                   <span v-if="evt.location" class="flex items-center gap-1">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
@@ -258,20 +258,20 @@ const navigateToEvent = (id: number) => {
                 </div>
               </div>
             </div>
-            <div class="flex-1 pl-20"></div>
+            <div class="hidden sm:block flex-1 pl-20"></div>
           </template>
 
           <!-- Right card (odd index) -->
           <template v-else>
-            <div class="flex-1 pr-20"></div>
-            <div class="flex-1 pl-20 flex justify-start">
+            <div class="hidden sm:block flex-1 pr-20"></div>
+            <div class="flex-1 pl-0 sm:pl-20 flex justify-start">
               <div
                 @click="navigateToEvent(evt.id)"
                 class="glass-card relative rounded-2xl p-6 hover-card cursor-pointer group w-full max-w-md transition-all duration-300 hover:-translate-y-1"
                 style="background: linear-gradient(135deg, rgba(255,255,255,0.7), rgba(248,246,242,0.9)); border: 1px solid rgba(216,178,106,0.25);"
               >
                 <!-- Connector line from card to dot -->
-                <div class="absolute top-1/2 w-6 h-px -translate-y-1/2 bg-gradient-to-r from-[#D8B26A]/40 to-transparent" style="left: -1.5rem;"></div>
+                <div class="hidden sm:block absolute top-1/2 w-6 h-px -translate-y-1/2 bg-gradient-to-r from-[#D8B26A]/40 to-transparent" style="left: -1.5rem;"></div>
 
                 <div class="flex items-start justify-between mb-3">
                   <div>
@@ -287,7 +287,7 @@ const navigateToEvent = (id: number) => {
                   {{ evt.summary }}
                 </p>
                 
-                <div class="flex items-center gap-4 text-xs text-[#4A4A3A]/50">
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#4A4A3A]/50">
                   <span v-if="evt.location" class="flex items-center gap-1">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>

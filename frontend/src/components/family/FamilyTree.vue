@@ -284,7 +284,7 @@ function relationLabel(m: FamilyMember): string {
     <p class="font-serif text-lg text-ink-black/60 mb-2">您的家族树还是空的</p>
     <p class="text-sm text-ink-black/40 mb-8">从记录第一位家人开始，见证家族与时代的关联</p>
     <button
-      class="px-8 py-2.5 rounded-full bg-vermillion text-white text-sm hover:bg-vermillion/85 transition-all hover:shadow-lg"
+      class="px-4 sm:px-8 py-2.5 rounded-full bg-vermillion text-white text-sm hover:bg-vermillion/85 transition-all hover:shadow-lg"
       @click="emit('add-member')"
     >
       ＋ 添加第一位家人

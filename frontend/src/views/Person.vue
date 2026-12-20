@@ -965,7 +965,7 @@ watch(isLevel2, (isL2) => {
     <div class="fixed inset-0 pointer-events-none opacity-40" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22 viewBox=%220 0 100 100%22%3E%3Cfill-rule=%22evenodd%22 clip-rule=%22evenodd%22 d=%22M0 0h100v100H0z%22 fill=%22%23F8F6F2%22/%3E%3Cpath d=%22M20 30c5-5 10-5 15 0s10 5 15 0 10-5 15 0 10 5 15 0 10-5 15 0%22 fill=%22none%22 stroke=%22%23D8B26A%22 stroke-width=%220.3%22 opacity=%220.3%22/%3E%3C/svg%3E');"></div>
 
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -973,8 +973,8 @@ watch(isLevel2, (isL2) => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/timeline')">中国历史</span>
@@ -993,15 +993,15 @@ watch(isLevel2, (isL2) => {
 
     
 
-    <section class="relative py-16 px-8" style="min-height: 580px;">
+    <section class="relative py-12 md:py-16 px-4 sm:px-8 md:min-h-[580px] overflow-hidden">
       <div class="absolute top-0 left-1/3 w-[500px] h-[180px] bg-gradient-to-b from-[#D8B26A]/12 to-transparent rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-0 right-0 w-72 h-72 bg-[#355C5A]/5 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-10 left-10 w-56 h-56 bg-[#C34739]/5 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-7xl mx-auto relative z-10">
-        <div class="grid grid-cols-12 gap-10 items-center">
-          <div class="col-span-5">
-            <div class="w-full aspect-[3/4] rounded-md overflow-hidden shadow-xl border border-[#D8B26A]/20 relative">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-center">
+          <div class="col-span-1 md:col-span-5">
+            <div class="w-full max-w-[240px] mx-auto md:max-w-none aspect-[3/4] rounded-md overflow-hidden shadow-xl border border-[#D8B26A]/20 relative">
               <div class="absolute inset-0 bg-gradient-to-br from-[#D8B26A]/25 to-[#355C5A]/20 flex items-center justify-center">
                 <span class="font-calligraphy text-8xl text-[#2C2C2C]/30">{{ person!.name.charAt(0) }}</span>
               </div>
@@ -1009,13 +1009,13 @@ watch(isLevel2, (isL2) => {
             </div>
           </div>
           
-          <div class="col-span-7">
-            <div class="flex items-baseline gap-4 mb-4">
-              <h1 class="font-calligraphy text-6xl md:text-7xl text-[#2C2C2C] tracking-wider">{{ person!.name }}</h1>
+          <div class="col-span-1 md:col-span-7">
+            <div class="flex flex-wrap items-baseline gap-4 mb-4">
+              <h1 class="font-calligraphy text-5xl md:text-7xl text-[#2C2C2C] tracking-wider">{{ person!.name }}</h1>
               <span class="text-xl text-[#4A4A3A] font-light" v-if="person!.courtesy_name">字 {{ person!.courtesy_name }}</span>
             </div>
             
-            <div class="flex items-center gap-4 text-base text-[#4A4A3A] mb-6">
+            <div class="flex flex-wrap items-center gap-4 text-base text-[#4A4A3A] mb-6">
               <span>{{ person!.dynasty }}</span>
               <span class="w-1 h-1 rounded-full bg-[#D8B26A]/50"></span>
               <span>{{ person!.occupations?.[0] || '历史人物' }}</span>
@@ -1063,10 +1063,10 @@ watch(isLevel2, (isL2) => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section v-if="!isLevel2 || (person!.life_events?.length || 0) > 0" class="px-8 py-14">
+    <section v-if="!isLevel2 || (person!.life_events?.length || 0) > 0" class="px-4 sm:px-8 py-14">
       <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-10 gap-10">
-          <div :class="(!isLevel2 && (person!.related_people?.length || 0) > 0) ? 'col-span-4' : 'col-span-10'">
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-10">
+          <div :class="(!isLevel2 && (person!.related_people?.length || 0) > 0) ? 'col-span-1 md:col-span-4' : 'col-span-1 md:col-span-10'">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
               <span class="w-1 h-7 bg-[#C34739] rounded-full"></span>
               人生轨迹
@@ -1104,7 +1104,7 @@ watch(isLevel2, (isL2) => {
             </div>
           </div>
           
-          <div v-if="!isLevel2 || (person!.related_people?.length || 0) > 0" class="col-span-6">
+          <div v-if="!isLevel2 || (person!.related_people?.length || 0) > 0" class="col-span-1 md:col-span-6">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
               <span class="w-1 h-7 bg-[#355C5A] rounded-full"></span>
               人物关系
@@ -1119,13 +1119,13 @@ watch(isLevel2, (isL2) => {
     <template v-if="!isLevel2 || relatedEventsData.length > 0">
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14 bg-[#F5F2EC]/50">
+    <section class="px-4 sm:px-8 py-14 bg-[#F5F2EC]/50">
       <div class="max-w-7xl mx-auto">
         <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
           <span class="w-1 h-7 bg-[#8B5A2B] rounded-full"></span>
           代表事件
         </h2>
-        <div class="grid grid-cols-3 gap-6" v-if="relatedEventsData.length > 0">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" v-if="relatedEventsData.length > 0">
           <div 
             v-for="ev in relatedEventsData" 
             :key="ev.id"
@@ -1171,7 +1171,7 @@ watch(isLevel2, (isL2) => {
     <template v-if="!isLevel2 || achievementsList.length > 0">
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14">
+    <section class="px-4 sm:px-8 py-14">
       <div class="max-w-7xl mx-auto">
         <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-8 flex items-center gap-3">
           <span class="w-1 h-7 bg-[#5C7A5E] rounded-full"></span>
@@ -1213,14 +1213,14 @@ watch(isLevel2, (isL2) => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14 bg-[#F5F2EC]/50">
+    <section class="px-4 sm:px-8 py-14 bg-[#F5F2EC]/50">
       <div class="max-w-7xl mx-auto">
         <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-10 flex items-center gap-3">
           <span class="w-1 h-7 bg-[#D8B26A] rounded-full"></span>
           历史定位
         </h2>
-        <div class="grid grid-cols-10 gap-10 items-stretch">
-          <div class="col-span-6 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-10 items-stretch">
+          <div class="col-span-1 md:col-span-6 space-y-8">
             <div>
               <div class="text-xl text-[#C34739] font-serif font-medium mb-3">{{ historicalAssessment.title }}</div>
               <div class="w-16 h-px bg-[#D8B26A]/50 mb-4"></div>
@@ -1256,7 +1256,7 @@ watch(isLevel2, (isL2) => {
             </div>
           </div>
           
-          <div class="col-span-4">
+          <div class="col-span-1 md:col-span-4">
             <div class="bg-white/60 rounded-md border border-[#D8B26A]/20 px-6 py-6 flex flex-col h-full">
               <div class="text-center mb-3">
                 <h4 class="font-calligraphy text-lg text-[#2C2C2C] mb-1">五维分析</h4>
@@ -1275,13 +1275,13 @@ watch(isLevel2, (isL2) => {
 
     <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
-    <section class="px-8 py-14 relative overflow-hidden">
+    <section class="px-4 sm:px-8 py-14 relative overflow-hidden">
       <div class="absolute bottom-0 left-0 right-0 h-64 bg-gradient-to-t from-[#355C5A]/5 to-transparent pointer-events-none"></div>
       <div class="absolute bottom-0 left-1/4 w-72 h-32 bg-[#2C2C2C]/3 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-0 right-1/3 w-56 h-24 bg-[#4A4A3A]/5 rounded-full blur-2xl pointer-events-none"></div>
       
       <div class="max-w-7xl mx-auto relative z-10">
-        <div class="flex items-center justify-between mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
           <h2 class="font-calligraphy text-2xl text-[#2C2C2C] flex items-center gap-3">
             <span class="w-1 h-7 bg-[#4A6F7A] rounded-full"></span>
             继续探索
@@ -1300,7 +1300,7 @@ watch(isLevel2, (isL2) => {
           </div>
         </div>
         
-        <div v-if="exploreTab === 'person' && recommendedPersons.length > 0" class="grid grid-cols-6 gap-4" style="min-height: 340px;">
+        <div v-if="exploreTab === 'person' && recommendedPersons.length > 0" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4" style="min-height: 340px;">
           <div 
             v-for="rp in recommendedPersons" 
             :key="rp.id"
@@ -1327,7 +1327,7 @@ watch(isLevel2, (isL2) => {
           暂无更多推荐人物
         </div>
 
-        <div v-else-if="exploreTab === 'event' && recommendedEvents.length > 0" class="grid grid-cols-4 gap-5" style="min-height: 340px;">
+        <div v-else-if="exploreTab === 'event' && recommendedEvents.length > 0" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5" style="min-height: 340px;">
           <div 
             v-for="ev in recommendedEvents" 
             :key="ev.id"
