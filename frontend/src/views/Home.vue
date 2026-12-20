@@ -1,9 +1,24 @@
 <script setup lang="ts">
-import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { getStats } from '@/services/familyStore'
-import { relatedDynastyRefs } from '@/services/dynastyRelations'
-import { readRecentDynasties } from '@/services/recentDynasties'
+import {
+  INTEREST_TAGS,
+  MAX_BATCH,
+  addDislike,
+  dayIndex,
+  hasProfile,
+  markShown,
+  readBatchIndex,
+  recordBehavior,
+  removeDislike,
+  saveTags,
+  skipOnboarding,
+  writeBatchIndex,
+  type InterestTag,
+  type ItemType
+} from '@/services/interestProfile'
+import { buildRecommendations, type RecCandidate } from '@/services/recommender'
 
 interface SearchEntry {
   t: 'd' | 'p' | 'e' | 'k'
@@ -177,6 +192,16 @@ const resultGroups = computed(() => {
 
 const openEntry = (e: SearchEntry) => {
   searchOpen.value = false
+  // 搜索词是「为你推荐」最直接的兴趣信号
+  const q = searchQuery.value.trim()
+  if (q && e.i) {
+    recordBehavior({
+      kind: 'search',
+      name: q,
+      id: e.i,
+      dynastyId: e.d || Math.floor(e.i / 1000)
+    })
+  }
   if (e.t === 'd' && e.i) router.push(`/dynasty/${e.i}`)
   else if (e.t === 'p' && e.i) router.push(e.l === 2 ? `/person/${e.i}/story` : `/person/${e.i}`)
   else if (e.t === 'e' && e.i) router.push(`/event/${e.i}`)
@@ -271,11 +296,7 @@ const mulberry32 = (seed: number) => {
   }
 }
 
-/** 本地日期序号：同一天固定、跨天变化 */
-const dayIndex = () => {
-  const now = new Date()
-  return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000)
-}
+/** 本地日期序号：同一天固定、跨天变化（定义在兴趣档案里，供推荐共用） */
 
 const shuffled = <T,>(list: T[], seed: number): T[] => {
   const rnd = mulberry32(seed)
@@ -301,10 +322,7 @@ const weeklyDynastyOrder = (week: number): number[] => {
   return Array.from(new Set(shuffled(pool, week * 1013 + 17)))
 }
 
-const dynastyNameOf = (id: number) =>
-  (indexData.value?.dynasties || []).find(d => d.id === id)?.name || ''
-
-/** 当天「今日历史」所属朝代：按周轮换，跨周时避开前一天 */
+/** 当天「每日一史」所属朝代：按周轮换，跨周时避开前一天 */
 const dailyDynastyId = (day: number): number => {
   const week = Math.floor(day / 7)
   const dow = day - week * 7
@@ -376,40 +394,43 @@ const dailyEvent = computed<SearchEntry | null>(() => {
   return list[list.length - 1]
 })
 
-/** 热门人物：每天 4 个不同朝代、每朝 1 位，优先有独立故事页的人物 */
+/** 每天为每个朝代抽一位「国民级」人物，7 天内不重复 */
+const pickHotPerson = (pool: SearchEntry[], did: number, day: number): SearchEntry | undefined => {
+  if (!pool.length) return undefined
+  return pool[Math.floor(mulberry32(day * 104729 + did)() * pool.length)]
+}
+
+/** 热门人物：每天 4 个不同朝代、每朝 1 位，取影响力前列 8 人轮换 */
 const hotPersons = computed<SearchEntry[]>(() => {
   if (!indexData.value) return []
   const day = dayIndex()
   const week = Math.floor(day / 7)
   const dow = day - week * 7
-  const ids = indexData.value.dynasties.map(d => d.id)
-  const order = shuffled(ids, week * 7919 + 101)
+  const order = shuffled(indexData.value.dynasties.map(d => d.id), week * 7919 + 101)
   if (!order.length) return []
-
-  const prevDay = day - 1
-  const prevWeek = Math.floor(prevDay / 7)
-  const prevDow = prevDay - prevWeek * 7
-  const prevOrder = shuffled(ids, prevWeek * 7919 + 101)
 
   const out: SearchEntry[] = []
   for (let k = 0; k < 4 && k < order.length; k++) {
     const did = order[(dow * 4 + k) % order.length]
     const all = personsByDynasty.value.get(did) || []
     if (!all.length) continue
-    // 先按影响力取前 6 位候选，再按日期种子轮换，避免每天都是同一人
     const pool = all
       .slice()
       .sort((a, b) => (b.w || 0) - (a.w || 0) || (a.i || 0) - (b.i || 0))
-      .slice(0, 6)
-    const size = pool.length
-    let person = pool[Math.floor(mulberry32(day * 104729 + did)() * size)]
+      .slice(0, 8)
 
-    // 同一朝代、同一位置昨天已推送过同一人时顺延一位
-    const prevDid = prevOrder[(prevDow * 4 + k) % prevOrder.length]
-    if (prevDid === did && pool.length > 1) {
-      const prevPerson = pool[Math.floor(mulberry32((day - 1) * 104729 + did)() * size)]
-      if (prevPerson && prevPerson.i === person.i) {
-        person = pool[(pool.indexOf(person) + 1) % pool.length]
+    const week6 = new Set<number>()
+    for (let back = 1; back <= 6; back++) {
+      const prev = pickHotPerson(pool, did, day - back)
+      if (prev?.i) week6.add(prev.i)
+    }
+    const start = Math.floor(mulberry32(day * 104729 + did)() * pool.length)
+    let person = pool[start]
+    for (let step = 0; step < pool.length; step++) {
+      const cand = pool[(start + step) % pool.length]
+      if (cand?.i && !week6.has(cand.i)) {
+        person = cand
+        break
       }
     }
     if (person) out.push(person)
@@ -417,51 +438,105 @@ const hotPersons = computed<SearchEntry[]>(() => {
   return out
 })
 
-/** 为你推荐：优先接着最近浏览的朝代，推荐内容相关的朝代 */
-const recommendation = computed<{ dynasty: DynastyLite; reason: string } | null>(() => {
-  const list = indexData.value?.dynasties || []
-  if (!list.length) return null
-  const byId = (id: number) => list.find(d => d.id === id)
+/* ---------------- 为你推荐：本地兴趣画像 + 混合打分 ---------------- */
+const recTick = ref(0)
+const pickedTags = ref<InterestTag[]>([])
+const onboarded = ref(false)
+const batch = ref(0)
+const toast = ref<{ text: string; undo: boolean } | null>(null)
+const lastDisliked = ref<{ type: ItemType; id: number } | null>(null)
+let toastTimer: number | undefined
 
-  // 另外两张卡已占用的朝代，避免三卡撞车
-  const used = new Set<number>()
+/** 另外两张卡已占用的朝代：推荐里降权，避免三卡撞车 */
+const usedDynasties = computed<number[]>(() => {
+  const list: number[] = []
+  if (dailyEvent.value?.d) list.push(dailyEvent.value.d)
+  for (const p of hotPersons.value) if (p.d) list.push(p.d)
+  return list
+})
+
+const recList = computed<RecCandidate[]>(() => {
+  void recTick.value
+  const data = indexData.value
+  if (!data) return []
+  const excluded: Array<{ type: ItemType; id: number }> = []
   const ev = dailyEvent.value
-  if (ev?.d) used.add(ev.d)
-  for (const p of hotPersons.value) {
-    if (p.d) used.add(p.d)
-  }
-
-  const recent = readRecentDynasties().find(id => !!byId(id))
-  if (recent) {
-    for (const ref of relatedDynastyRefs(recent)) {
-      if (used.has(ref.id)) continue
-      const d = byId(ref.id)
-      if (d) return { dynasty: d, reason: `你刚看过${dynastyNameOf(recent)} · ${ref.reason}` }
-    }
-    // 关联朝代都被占用时，退到时间上最近的未占用朝代
-    const ordered = [...list].sort((a, b) => a.start - b.start)
-    const i = ordered.findIndex(d => d.id === recent)
-    for (const step of [1, -1, 2, -2]) {
-      const d = ordered[i + step]
-      if (d && !used.has(d.id)) return { dynasty: d, reason: `你刚看过${dynastyNameOf(recent)} · 时间相邻` }
-    }
-  }
-
-  const day = dayIndex()
-  const order = weeklyDynastyOrder(Math.floor(day / 7))
-  const fallbackId = order.find(id => !used.has(id)) || order[0]
-  const d = fallbackId ? byId(fallbackId) : undefined
-  return d ? { dynasty: d, reason: '本周精选 · 与今日内容互补' } : null
+  if (ev?.i) excluded.push({ type: 'event', id: ev.i })
+  for (const p of hotPersons.value) if (p.i) excluded.push({ type: 'person', id: p.i })
+  return buildRecommendations({
+    entries: data.entries,
+    dynasties: data.dynasties,
+    excluded,
+    usedDynasties: usedDynasties.value
+  })
 })
 
-const dailyDynasty = computed<DynastyLite | null>(() => recommendation.value?.dynasty || null)
-const recommendReason = computed(() => recommendation.value?.reason || '')
-
-const dailyDynastyDesc = computed(() => {
-  const s = dailyDynasty.value?.summary || ''
-  const first = s.split(/[。；]/)[0]
-  return first ? first + '。' : ''
+const currentRec = computed<RecCandidate | null>(() => {
+  if (!onboarded.value) return null
+  const list = recList.value
+  if (!list.length) return null
+  return list[Math.min(batch.value, list.length - 1)]
 })
+
+watch(currentRec, cur => {
+  if (cur) markShown(cur.type, cur.id)
+})
+
+const toggleTag = (id: InterestTag) => {
+  const i = pickedTags.value.indexOf(id)
+  if (i >= 0) pickedTags.value.splice(i, 1)
+  else pickedTags.value.push(id)
+}
+
+const finishOnboarding = () => {
+  if (pickedTags.value.length) saveTags([...pickedTags.value])
+  else skipOnboarding()
+  onboarded.value = true
+  recTick.value += 1
+}
+
+const showToast = (text: string, undo = false) => {
+  toast.value = { text, undo }
+  if (toastTimer) window.clearTimeout(toastTimer)
+  toastTimer = window.setTimeout(() => {
+    toast.value = null
+  }, 3000)
+}
+
+const nextBatch = () => {
+  if (batch.value >= MAX_BATCH - 1) {
+    showToast('今天先看到这，明天再来')
+    return
+  }
+  batch.value += 1
+  writeBatchIndex(batch.value)
+}
+
+const dislikeRec = () => {
+  const cur = currentRec.value
+  if (!cur) return
+  addDislike(cur.type, cur.id)
+  lastDisliked.value = { type: cur.type, id: cur.id }
+  recTick.value += 1
+  showToast('已减少此类推荐', true)
+}
+
+const undoDislike = () => {
+  const d = lastDisliked.value
+  if (!d) return
+  removeDislike(d.type, d.id)
+  lastDisliked.value = null
+  recTick.value += 1
+  toast.value = null
+}
+
+const openRec = () => {
+  const cur = currentRec.value
+  if (!cur) return
+  if (cur.type === 'person') router.push(cur.level === 2 ? `/person/${cur.id}/story` : `/person/${cur.id}`)
+  else if (cur.type === 'event') router.push(`/event/${cur.id}`)
+  else router.push(`/dynasty/${cur.id}`)
+}
 
 /* ---------------- 统计数字 ---------------- */
 const stats = ref({ persons: 0, events: 0, works: 0, family: 0 })
@@ -552,6 +627,10 @@ onMounted(() => {
     isLoaded.value = true
   }, 50)
 
+  // 冷启动状态与当天批次
+  onboarded.value = hasProfile()
+  batch.value = readBatchIndex()
+
   animateElements()
   window.addEventListener('scroll', handleScroll)
   document.addEventListener('mousedown', onDocMouseDown)
@@ -566,6 +645,7 @@ onUnmounted(() => {
   sectionObserver?.disconnect()
   window.removeEventListener('scroll', handleScroll)
   document.removeEventListener('mousedown', onDocMouseDown)
+  if (toastTimer) window.clearTimeout(toastTimer)
 })
 
 const navigateToPerson = (id?: number, level?: number) => {
@@ -583,10 +663,6 @@ const navigateToFamily = () => {
 
 const openDailyEvent = () => {
   if (dailyEvent.value?.i) router.push(`/event/${dailyEvent.value.i}`)
-}
-
-const openDailyDynasty = () => {
-  if (dailyDynasty.value) router.push(`/dynasty/${dailyDynasty.value.id}`)
 }
 </script>
 
@@ -835,14 +911,14 @@ const openDailyDynasty = () => {
                 <svg class="w-4 h-4 text-[#D8B26A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
                 </svg>
-                <span class="text-sm font-medium text-[#2C2C2C]">今日历史</span>
+                <span class="text-sm font-medium text-[#2C2C2C]">每日一史</span>
               </div>
             </div>
             <div class="p-4 flex flex-col flex-1">
               <div class="h-36 rounded-md overflow-hidden mb-3">
                 <img 
                   :src="dailyEvent ? imageFor(dailyEvent.n, 'event') : ''"
-                  :alt="dailyEvent ? dailyEvent.n : '今日历史'"
+                  :alt="dailyEvent ? dailyEvent.n : '每日一史'"
                   class="w-full h-full object-cover"
                 />
               </div>
@@ -905,18 +981,41 @@ const openDailyDynasty = () => {
               </div>
             </div>
             <div class="p-4 flex flex-col flex-1">
-              <div class="h-36 rounded-md overflow-hidden mb-3">
-                <img 
-                  :src="dailyDynasty ? imageFor(dailyDynasty.name, 'dynasty') : ''"
-                  :alt="dailyDynasty ? dailyDynasty.name : '为你推荐'"
-                  class="w-full h-full object-cover"
-                />
-              </div>
-              <template v-if="dailyDynasty">
-                <div class="text-[11px] text-[#D8B26A] mb-1 truncate">{{ recommendReason }}</div>
-                <h4 class="font-calligraphy text-lg text-[#2C2C2C] mb-1">{{ dailyDynasty.name }} · {{ dailyDynasty.duration }}</h4>
-                <p class="text-sm text-[#4A4A3A]/80 line-clamp-2 mb-3 flex-1">{{ dailyDynastyDesc }}</p>
-                <button @click="openDailyDynasty" class="w-full py-2 text-sm text-[#C34739] hover:bg-[#C34739]/5 rounded-md transition-colors">开始探索</button>
+              <template v-if="!onboarded">
+                <h4 class="font-calligraphy text-xl text-[#2C2C2C] mb-3">从哪儿开始看？</h4>
+                <div class="flex flex-wrap gap-2 mb-3">
+                  <button
+                    v-for="tag in INTEREST_TAGS"
+                    :key="tag.id"
+                    @click="toggleTag(tag.id)"
+                    class="px-3 py-1.5 rounded-full border text-xs transition-colors"
+                    :class="pickedTags.includes(tag.id)
+                      ? 'border-[#C34739] text-[#C34739] bg-[#C34739]/5'
+                      : 'border-[#355C5A]/20 text-[#4A4A3A]/80 hover:border-[#355C5A]/50'"
+                  >{{ tag.label }}</button>
+                </div>
+                <button
+                  @click="finishOnboarding"
+                  class="mt-auto w-full py-2 text-sm text-[#355C5A] hover:bg-[#355C5A]/5 rounded-md transition-colors"
+                >{{ pickedTags.length ? '开始探索' : '先随便逛逛' }} →</button>
+              </template>
+              <template v-else-if="currentRec">
+                <div class="h-36 rounded-md overflow-hidden mb-3">
+                  <img
+                    :src="imageFor(currentRec.name, currentRec.type)"
+                    :alt="currentRec.name"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="text-[11px] text-[#D8B26A] mb-1 truncate">{{ currentRec.reason }}</div>
+                <h4 class="font-calligraphy text-lg text-[#2C2C2C] mb-1 truncate">{{ currentRec.name }}</h4>
+                <div class="text-[11px] text-[#4A4A3A]/55 mb-1">{{ currentRec.typeLine }}</div>
+                <p class="text-sm text-[#4A4A3A]/80 line-clamp-2 mb-3 flex-1">{{ currentRec.desc }}</p>
+                <button @click="openRec" class="w-full py-2 text-sm text-[#C34739] hover:bg-[#C34739]/5 rounded-md transition-colors">{{ currentRec.actionLabel }}</button>
+                <div class="flex items-center justify-between mt-2 text-[11px] text-[#4A4A3A]/50">
+                  <button @click="dislikeRec" class="hover:text-[#C34739] transition-colors">不感兴趣</button>
+                  <button @click="nextBatch" class="hover:text-[#355C5A] transition-colors">换一批 {{ batch + 1 }}/{{ MAX_BATCH }}</button>
+                </div>
               </template>
               <div v-else class="flex-1 flex items-center justify-center text-sm text-[#4A4A3A]/50">内容加载中…</div>
             </div>
@@ -924,6 +1023,14 @@ const openDailyDynasty = () => {
         </div>
       </div>
     </section>
+
+    <div
+      v-if="toast"
+      class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 px-4 py-2 rounded-full bg-[#2C2C2C]/90 text-[#F8F6F2] text-xs shadow-lg"
+    >
+      <span>{{ toast.text }}</span>
+      <button v-if="toast.undo" @click="undoDislike" class="text-[#E8C882] hover:underline">撤销</button>
+    </div>
 
     <section class="py-12 px-4 sm:px-8 bg-[#F5F2EC]/50">
       <div class="max-w-7xl mx-auto">
