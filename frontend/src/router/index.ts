@@ -14,6 +14,7 @@ const FamilyMemberProfile = () => import('@/views/FamilyMemberProfile.vue')
 const MemberForm = () => import('@/components/family/MemberForm.vue')
 import { persons } from '@/mock/data'
 import { ensureHistoryIndex } from '@/services/historyIndex'
+import { recordVisit } from '@/services/interestProfile'
 
 // 旧版遗留的占位朝代 id → 真实朝代 id，避免旧链接落到只有几个人物的假页面
 const LEGACY_DYNASTY_IDS: Record<string, string> = {
@@ -155,6 +156,17 @@ const router = createRouter({
     // 直接归位：smooth 会让页面在新页面挂载后继续滚动，
     // 与入场动效叠加成"整页上浮/弹跳"的观感。
     return { top: 0 }
+  }
+})
+
+// 浏览行为写入本地兴趣档案，供首页「为你推荐」使用（不上传）
+router.afterEach(to => {
+  const id = Number(to.params.id)
+  if (!Number.isFinite(id)) return
+  if (to.name === 'Person' || to.name === 'PersonStory') recordVisit('person', id)
+  else if (to.name === 'Event') recordVisit('event', id)
+  else if (to.name === 'Dynasty' || to.name === 'DynastyEvents' || to.name === 'DynastyPersons') {
+    recordVisit('dynasty', id)
   }
 })
 
