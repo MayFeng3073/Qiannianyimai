@@ -197,3 +197,14 @@ export function readBatchIndex(): number {
 export function writeBatchIndex(index: number) {
   writeJson(KEYS.batch, { day: dayIndex(), index })
 }
+
+/** 测试用：清空全部本地兴趣档案，回到冷启动状态 */
+export function resetInterestProfile() {
+  for (const key of Object.values(KEYS)) {
+    try {
+      localStorage.removeItem(key)
+    } catch {
+      /* 忽略不可写场景 */
+    }
+  }
+}

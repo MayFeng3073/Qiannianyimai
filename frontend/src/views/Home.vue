@@ -12,6 +12,7 @@ import {
   readBatchIndex,
   recordBehavior,
   removeDislike,
+  resetInterestProfile,
   saveTags,
   skipOnboarding,
   writeBatchIndex,
@@ -663,6 +664,12 @@ const navigateToFamily = () => {
   router.push('/family')
 }
 
+/** 测试用：清空本地兴趣档案并刷新，回到冷启动 */
+const resetColdStart = () => {
+  resetInterestProfile()
+  window.location.reload()
+}
+
 const openDailyEvent = () => {
   if (dailyEvent.value?.i) router.push(`/event/${dailyEvent.value.i}`)
 }
@@ -715,6 +722,12 @@ const openDailyEvent = () => {
             </svg>
             <span class="hidden sm:inline">我的家族</span>
           </span>
+          <!-- 测试用：清空本地兴趣档案后回到冷启动，上线前删除 -->
+          <span
+            @click="resetColdStart"
+            title="测试用：清空本地兴趣档案，回到冷启动"
+            class="text-xs text-[#4A4A3A]/50 px-2 py-1 rounded border border-dashed border-[#4A4A3A]/25 cursor-pointer hover:text-[#C34739] hover:border-[#C34739]/40 transition-colors"
+          >恢复冷启动</span>
         </nav>
       </div>
     </header>
@@ -1013,8 +1026,8 @@ const openDailyEvent = () => {
                   <p class="text-sm text-[#4A4A3A]/75">没遇到想看的？</p>
                   <button
                     @click="navigateToTimeline"
-                    class="px-5 py-2 text-sm rounded-full border border-[#C34739]/40 text-[#C34739] hover:bg-[#C34739]/5 transition-colors"
-                  >去<span class="font-semibold underline underline-offset-4">时间轴</span>看看 →</button>
+                    class="text-sm text-[#C34739] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
+                  >去时间轴看看</button>
                 </div>
               </template>
               <template v-else-if="currentRec">
