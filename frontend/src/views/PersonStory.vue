@@ -87,7 +87,9 @@ const narrativeEdges = computed(() => {
 })
 
 const goBack = () => {
-  navigateToDynastyPersons()
+  // 有站内来源（首页推荐、事件页等）时回到上一页；直接打开链接才回本朝人物列表
+  if (window.history.state?.back) router.back()
+  else navigateToDynastyPersons()
 }
 
 const navigateToPerson = (name: string) => {

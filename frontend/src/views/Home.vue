@@ -65,6 +65,8 @@ const popularSearches = ['李白', '武则天', '安史之乱', '唐朝', '丝�
 
 /* ---------------- 全库索引（首次交互时加载一次） ---------------- */
 const indexData = ref<SearchIndex | null>(null)
+/** 人物 id → 一句话简介（人物详情页引号内的定位语） */
+const personIntro = ref<Map<number, string>>(new Map())
 const indexLoading = ref(false)
 const indexError = ref('')
 let indexPromise: Promise<void> | null = null
@@ -122,10 +124,13 @@ const ensureIndex = (): Promise<void> => {
       if (!r.ok) throw new Error('HTTP ' + r.status)
       return r.json() as Promise<SearchIndex>
     }),
-    fetchJson<AncientIndex>('/data/ancient-index.json')
+    fetchJson<AncientIndex>('/data/ancient-index.json'),
+    // 人物一句话简介（详情页引号里那句），推荐卡用；加载失败不影响主流程
+    fetchJson<Record<string, string>>('/data/person-intro.json')
   ])
-    .then(([big, ancient]) => {
+    .then(([big, ancient, intro]) => {
       indexData.value = mergeAncientIndex(big, ancient)
+      personIntro.value = new Map(Object.entries(intro || {}).map(([k, v]) => [Number(k), v]))
     })
     .catch(() => {
       indexError.value = '索引加载失败，请检查网络后刷新'
@@ -470,7 +475,8 @@ const recList = computed<RecCandidate[]>(() => {
     entries: data.entries,
     dynasties: data.dynasties,
     excluded,
-    usedDynasties: usedDynasties.value
+    usedDynasties: usedDynasties.value,
+    personIntros: personIntro.value
   })
 })
 
@@ -1004,30 +1010,32 @@ const openDailyEvent = () => {
             </div>
             <div class="p-4 flex flex-col flex-1">
               <template v-if="!onboarded">
-                <h4 class="font-calligraphy text-xl text-[#2C2C2C] mb-3 text-center">从哪儿开始看？</h4>
-                <div class="flex flex-wrap justify-center gap-2 mb-3">
+                <div class="flex-1 flex flex-col items-center justify-center text-center gap-4">
+                  <h4 class="font-calligraphy text-xl text-[#2C2C2C]">从哪儿开始看？</h4>
+                  <div class="flex flex-wrap justify-center gap-2">
+                    <button
+                      v-for="tag in INTEREST_TAGS"
+                      :key="tag.id"
+                      @click="toggleTag(tag.id)"
+                      class="px-3 py-1.5 rounded-full border text-xs transition-colors"
+                      :class="pickedTags.includes(tag.id)
+                        ? 'border-[#C34739] text-[#C34739] bg-[#C34739]/5'
+                        : 'border-[#355C5A]/20 text-[#4A4A3A]/80 hover:border-[#355C5A]/50'"
+                    >{{ tag.label }}</button>
+                  </div>
                   <button
-                    v-for="tag in INTEREST_TAGS"
-                    :key="tag.id"
-                    @click="toggleTag(tag.id)"
-                    class="px-3 py-1.5 rounded-full border text-xs transition-colors"
-                    :class="pickedTags.includes(tag.id)
-                      ? 'border-[#C34739] text-[#C34739] bg-[#C34739]/5'
-                      : 'border-[#355C5A]/20 text-[#4A4A3A]/80 hover:border-[#355C5A]/50'"
-                  >{{ tag.label }}</button>
+                    @click="finishOnboarding"
+                    class="px-5 py-2 text-sm text-[#355C5A] hover:bg-[#355C5A]/5 rounded-md transition-colors"
+                  >{{ pickedTags.length ? '开始探索' : '先随便逛逛' }} →</button>
                 </div>
-                <button
-                  @click="finishOnboarding"
-                  class="mt-auto w-full py-2 text-sm text-[#355C5A] hover:bg-[#355C5A]/5 rounded-md transition-colors"
-                >{{ pickedTags.length ? '开始探索' : '先随便逛逛' }} →</button>
               </template>
               <template v-else-if="exhausted">
                 <div class="flex-1 flex flex-col items-center justify-center text-center gap-4">
                   <p class="text-sm text-[#4A4A3A]/75">没遇到想看的？</p>
                   <button
                     @click="navigateToTimeline"
-                    class="text-sm text-[#C34739] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
-                  >去时间轴看看</button>
+                    class="text-sm text-[#C34739] transition-transform duration-200 hover:-translate-y-0.5"
+                  >去时间轴看看 →</button>
                 </div>
               </template>
               <template v-else-if="currentRec">
