@@ -8,14 +8,15 @@ import {
   DAY_MS,
   INTEREST_TAGS,
   dayIndex,
+  dynastyIdOfTag,
+  isDynastyTag,
   readBehaviors,
   readDislikes,
   readShown,
   readTags,
-  type InterestTag,
+  type DomainTag,
   type ItemType
 } from './interestProfile'
-import { readRecentDynasties } from './recentDynasties'
 import { relatedDynastyRefs } from './dynastyRelations'
 
 export interface RecEntry {
@@ -44,8 +45,6 @@ export interface RecCandidate {
   dynastyName: string
   /** 二级人物需要跳故事页 */
   level?: number
-  /** 卡片小字：`唐 · 人物` / `唐 · 事件` / `朝代` */
-  typeLine: string
   desc: string
   reason: string
   actionLabel: string
@@ -60,7 +59,7 @@ const ACTION_LABEL: Record<ItemType, string> = {
 }
 
 /** 兴趣标签 → 内容关键词（名称/副标题/简介里出现即算命中） */
-const TAG_RULES: Record<InterestTag, RegExp> = {
+const TAG_RULES: Record<DomainTag, RegExp> = {
   military: /(战|役|征|伐|兵|军|将|帅|围|攻|叛|起义|武|阵|烽|戍|捷|败)/,
   culture: /(诗|词|曲|文|赋|书|画|乐|舞|典籍|文学|艺术|书院|小说|戏|印|刻)/,
   thought: /(儒|道|法家|墨|佛|禅|理学|心学|思想|学派|诸子|百家|经学|玄学|宗教|学说|礼)/,
@@ -110,22 +109,20 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
   const behaviors = readBehaviors()
   const shown = readShown()
 
+  const domainTags = tags.filter((t): t is DomainTag => !isDynastyTag(t))
+  const dynastyTags = new Set(tags.filter(isDynastyTag).map(dynastyIdOfTag))
+
   const blocked = new Set<string>()
   for (const x of opts.excluded || []) blocked.add(`${x.type}:${x.id}`)
   for (const d of readDislikes()) blocked.add(`${d.type}:${d.id}`)
   // 今天已展示的留在池里（否则列表前移会让卡片当场跳走），跨天后再去重
   for (const s of shown) if (s.day !== today) blocked.add(`${s.type}:${s.id}`)
 
-  // 朝代兴趣权重：近 7 天浏览半衰，另读朝代页留下的最近浏览
+  // 朝代兴趣权重：只认真实浏览过的行为（带时间戳，7 天半衰）
   const dynWeight = new Map<number, number>()
-  const addWeight = (id: number, w: number) => {
-    if (!id || !Number.isFinite(w) || w <= 0) return
-    dynWeight.set(id, (dynWeight.get(id) || 0) + w)
-  }
   for (const b of behaviors) {
-    if (b.dynastyId) addWeight(b.dynastyId, decay(b.at, now, 7))
+    if (b.dynastyId) dynWeight.set(b.dynastyId, (dynWeight.get(b.dynastyId) || 0) + decay(b.at, now, 7))
   }
-  readRecentDynasties().forEach((id, i) => addWeight(id, Math.pow(0.6, i)))
   let maxDyn = 0
   for (const w of dynWeight.values()) maxDyn = Math.max(maxDyn, w)
   const topDyn = [...dynWeight.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2)
@@ -148,7 +145,8 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
   ) => {
     if (!id || blocked.has(`${type}:${id}`)) return
     const text = `${name} ${subtitle} ${desc}`
-    const hits = tags.filter(t => TAG_RULES[t].test(text))
+    const hits = domainTags.filter(t => TAG_RULES[t].test(text))
+    const dynastyHit = dynastyTags.has(dynastyId)
     const dynAffinity = maxDyn ? (dynWeight.get(dynastyId) || 0) / maxDyn : 0
     let link = 0
     for (const [rid, w] of topDyn) {
@@ -159,7 +157,8 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
     const popularity = Math.min(1, Math.max(0, weight) / 100)
     const jitter = mulberry32(today * 104729 + id)() * 0.6
     const penalty = used.has(dynastyId) ? 1.5 : 0
-    const score = 3 * dynAffinity + 2 * hits.length + 2 * link + 1.5 * popularity + jitter - penalty
+    const tagScore = hits.length + (dynastyHit ? 1 : 0)
+    const score = 3 * dynAffinity + 2 * tagScore + 2 * link + 1.5 * popularity + jitter - penalty
 
     const dname = dynName.get(dynastyId) || ''
     const word = TYPE_WORD[type]
@@ -171,6 +170,8 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
     } else if (link > 0) {
       const src = topDyn.find(([rid]) => relatedDynastyRefs(rid).some(r => r.id === dynastyId))
       reason = `你刚看过「${dynName.get(src?.[0] || 0) || ''}」· 相关${word}`
+    } else if (dynastyHit) {
+      reason = `你选了「${dname}」`
     } else if (hits.length) {
       const label = INTEREST_TAGS.find(t => t.id === hits[0])?.label || ''
       reason = `${label} · ${dname}`
@@ -183,7 +184,6 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
       dynastyId,
       dynastyName: dname,
       level,
-      typeLine: type === 'dynasty' ? '朝代' : `${dname} · ${word}`,
       desc,
       reason,
       actionLabel: ACTION_LABEL[type],
