@@ -100,6 +100,8 @@ export interface RecommendOptions {
   excluded?: Array<{ type: ItemType; id: number }>
   /** 已被其他卡片使用的朝代，降权但不禁用 */
   usedDynasties?: number[]
+  /** 人物 id → 一句话简介（详情页引号里的定位语） */
+  personIntros?: Map<number, string>
 }
 
 export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
@@ -197,8 +199,11 @@ export function buildRecommendations(opts: RecommendOptions): RecCandidate[] {
   for (const e of opts.entries) {
     if (!e.i) continue
     const did = e.d || Math.floor(e.i / 1000)
-    if (e.t === 'p') push('person', e.i, e.n, did, e.s, personDesc(e.s), e.w || 10, e.l)
-    else if (e.t === 'e') push('event', e.i, e.n, did, e.s, e.o || e.s, e.w || 10)
+    if (e.t === 'p') {
+      // 优先用人物自己的定位语/简介，比「文化人物 · 712年—770年」更有代入感
+      const intro = opts.personIntros?.get(e.i)
+      push('person', e.i, e.n, did, e.s, intro || personDesc(e.s), e.w || 10, e.l)
+    } else if (e.t === 'e') push('event', e.i, e.n, did, e.s, e.o || e.s, e.w || 10)
   }
 
   out.sort((a, b) => b.score - a.score || a.id - b.id)
