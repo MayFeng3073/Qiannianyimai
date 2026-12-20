@@ -2,18 +2,30 @@
  * 本地兴趣档案 —— 兴趣标签、行为记录、负反馈、7 天展示记录、当日批次。
  * 全部只存在浏览器 localStorage，不上传、不跨设备同步；清空浏览器数据即视为重置。
  */
-export type InterestTag = 'military' | 'culture' | 'thought' | 'tech' | 'politics' | 'emperor'
+export type DomainTag = 'military' | 'culture' | 'thought' | 'tech' | 'politics' | 'emperor'
+/** 朝代标签：dyn:112 表示「唐」 */
+export type DynastyTag = `dyn:${number}`
+export type InterestTag = DomainTag | DynastyTag
 export type ItemType = 'person' | 'event' | 'dynasty'
 export type BehaviorKind = ItemType | 'search'
 
+/** 领域标签 + 大众辨识度最高的四个朝代，共 10 个 */
 export const INTEREST_TAGS: Array<{ id: InterestTag; label: string }> = [
   { id: 'military', label: '军事' },
   { id: 'culture', label: '文化' },
   { id: 'thought', label: '思想' },
   { id: 'tech', label: '科技' },
   { id: 'politics', label: '政治' },
-  { id: 'emperor', label: '帝王' }
+  { id: 'emperor', label: '帝王' },
+  { id: 'dyn:112', label: '唐' },
+  { id: 'dyn:113', label: '宋' },
+  { id: 'dyn:115', label: '明' },
+  { id: 'dyn:116', label: '清' }
 ]
+
+export const isDynastyTag = (tag: InterestTag): tag is DynastyTag => tag.startsWith('dyn:')
+
+export const dynastyIdOfTag = (tag: DynastyTag) => Number(tag.slice(4))
 
 /** 行为记录：浏览人物/事件/朝代、搜索词，都带时间戳用于半衰 */
 export interface BehaviorRecord {

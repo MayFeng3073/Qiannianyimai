@@ -443,6 +443,8 @@ const recTick = ref(0)
 const pickedTags = ref<InterestTag[]>([])
 const onboarded = ref(false)
 const batch = ref(0)
+/** 当天批次换到头：卡片切到「去时间轴」面板 */
+const exhausted = ref(false)
 const toast = ref<{ text: string; undo: boolean } | null>(null)
 const lastDisliked = ref<{ type: ItemType; id: number } | null>(null)
 let toastTimer: number | undefined
@@ -505,7 +507,7 @@ const showToast = (text: string, undo = false) => {
 
 const nextBatch = () => {
   if (batch.value >= MAX_BATCH - 1) {
-    showToast('今天先看到这，明天再来')
+    exhausted.value = true
     return
   }
   batch.value += 1
@@ -979,11 +981,18 @@ const openDailyEvent = () => {
                 </svg>
                 <span class="text-sm font-medium text-[#2C2C2C]">为你推荐</span>
               </div>
+              <div
+                v-if="onboarded && currentRec && !exhausted"
+                class="flex items-center gap-3 text-[11px] text-[#4A4A3A]/50"
+              >
+                <button @click="dislikeRec" class="hover:text-[#C34739] transition-colors">不感兴趣</button>
+                <button @click="nextBatch" class="hover:text-[#355C5A] transition-colors">换一批</button>
+              </div>
             </div>
             <div class="p-4 flex flex-col flex-1">
               <template v-if="!onboarded">
-                <h4 class="font-calligraphy text-xl text-[#2C2C2C] mb-3">从哪儿开始看？</h4>
-                <div class="flex flex-wrap gap-2 mb-3">
+                <h4 class="font-calligraphy text-xl text-[#2C2C2C] mb-3 text-center">从哪儿开始看？</h4>
+                <div class="flex flex-wrap justify-center gap-2 mb-3">
                   <button
                     v-for="tag in INTEREST_TAGS"
                     :key="tag.id"
@@ -999,6 +1008,15 @@ const openDailyEvent = () => {
                   class="mt-auto w-full py-2 text-sm text-[#355C5A] hover:bg-[#355C5A]/5 rounded-md transition-colors"
                 >{{ pickedTags.length ? '开始探索' : '先随便逛逛' }} →</button>
               </template>
+              <template v-else-if="exhausted">
+                <div class="flex-1 flex flex-col items-center justify-center text-center gap-4">
+                  <p class="text-sm text-[#4A4A3A]/75">没遇到想看的？</p>
+                  <button
+                    @click="navigateToTimeline"
+                    class="px-5 py-2 text-sm rounded-full border border-[#C34739]/40 text-[#C34739] hover:bg-[#C34739]/5 transition-colors"
+                  >去<span class="font-semibold underline underline-offset-4">时间轴</span>看看 →</button>
+                </div>
+              </template>
               <template v-else-if="currentRec">
                 <div class="h-36 rounded-md overflow-hidden mb-3">
                   <img
@@ -1009,13 +1027,8 @@ const openDailyEvent = () => {
                 </div>
                 <div class="text-[11px] text-[#D8B26A] mb-1 truncate">{{ currentRec.reason }}</div>
                 <h4 class="font-calligraphy text-lg text-[#2C2C2C] mb-1 truncate">{{ currentRec.name }}</h4>
-                <div class="text-[11px] text-[#4A4A3A]/55 mb-1">{{ currentRec.typeLine }}</div>
                 <p class="text-sm text-[#4A4A3A]/80 line-clamp-2 mb-3 flex-1">{{ currentRec.desc }}</p>
                 <button @click="openRec" class="w-full py-2 text-sm text-[#C34739] hover:bg-[#C34739]/5 rounded-md transition-colors">{{ currentRec.actionLabel }}</button>
-                <div class="flex items-center justify-between mt-2 text-[11px] text-[#4A4A3A]/50">
-                  <button @click="dislikeRec" class="hover:text-[#C34739] transition-colors">不感兴趣</button>
-                  <button @click="nextBatch" class="hover:text-[#355C5A] transition-colors">换一批 {{ batch + 1 }}/{{ MAX_BATCH }}</button>
-                </div>
               </template>
               <div v-else class="flex-1 flex items-center justify-center text-sm text-[#4A4A3A]/50">内容加载中…</div>
             </div>
