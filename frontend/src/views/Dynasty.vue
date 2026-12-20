@@ -1159,7 +1159,7 @@ onUnmounted(() => {
     <template v-if="hasData">
       <!-- Navigation -->
       <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-        <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
           <div class="flex items-center gap-6">
             <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
               <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -1167,8 +1167,8 @@ onUnmounted(() => {
               </div>
               <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
             </div>
-            <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-            <div class="text-sm text-[#4A4A3A]/60">
+            <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+            <div class="hidden md:block text-sm text-[#4A4A3A]/60">
               <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
               <span class="mx-1.5 text-[#D8B26A]/40">›</span>
               <span class="hover:text-[#355C5A] cursor-pointer" @click="navigateToTimeline">中国历史</span>
@@ -1182,14 +1182,14 @@ onUnmounted(() => {
       <BackButton fallback="/timeline" />
 
     <!-- Hero -->
-      <section class="relative py-16 px-8 overflow-hidden">
+      <section class="relative py-16 px-4 sm:px-8 overflow-hidden">
         <div class="absolute top-0 left-1/3 w-[500px] h-[180px] bg-gradient-to-b from-[#D8B26A]/12 to-transparent rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 right-0 w-72 h-72 bg-[#355C5A]/5 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-10 left-10 w-56 h-56 bg-[#C34739]/5 rounded-full blur-3xl pointer-events-none"></div>
         
         <div class="max-w-7xl mx-auto relative z-10">
           <div class="text-center mb-10">
-            <h1 class="font-calligraphy text-6xl md:text-7xl text-[#2C2C2C] tracking-wider mb-2">{{ dynasty!.name }}</h1>
+            <h1 class="font-calligraphy text-5xl md:text-7xl text-[#2C2C2C] tracking-wider mb-2">{{ dynasty!.name }}</h1>
             <div class="text-lg text-[#4A4A3A]/50 font-light tracking-wider mb-2">{{ dynasty!.english_name }}</div>
             <div class="text-2xl font-serif text-[#355C5A]">{{ formattedYear(dynasty!.start_year) }} — {{ formattedYear(dynasty!.end_year) }}</div>
             <p class="text-[#4A4A3A]/70 mt-6 max-w-2xl mx-auto leading-relaxed">{{ dynasty!.summary }}</p>
@@ -1238,7 +1238,7 @@ onUnmounted(() => {
                   class="text-xs text-[#4A4A3A]/60 hover:text-[#355C5A] transition-colors"
                 >{{ showAllPersons ? '收起' : `查看全部(${dynastyPersons.length})` }}</button>
               </div>
-              <div class="grid grid-cols-4 gap-3">
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 <div 
                   v-for="person in (showAllPersons ? dynastyPersons : dynastyPersons.slice(0, 8))" 
                   :key="person.id"
@@ -1263,10 +1263,10 @@ onUnmounted(() => {
       <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
       <!-- Overview + Map -->
-      <section class="px-8 py-14">
+      <section class="px-4 sm:px-8 py-14">
         <div class="max-w-7xl mx-auto">
           <div class="flex flex-col lg:flex-row gap-12">
-            <div class="flex-1 min-w-[320px]">
+            <div class="flex-1 min-w-0 lg:min-w-[320px]">
               <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-6 flex items-center gap-3">
                 <span class="w-1 h-7 bg-[#355C5A] rounded-full"></span>
                 朝代简介
@@ -1288,7 +1288,7 @@ onUnmounted(() => {
               </div>
             </div>
             
-            <div class="flex-[1.2] min-w-[420px]">
+            <div class="flex-[1.2] min-w-0 lg:min-w-[420px]">
               <h2 class="font-calligraphy text-2xl text-[#2C2C2C] mb-6 flex items-center gap-3">
                 <span class="w-1 h-7 bg-[#C34739] rounded-full"></span>
                 疆域示意图
@@ -1305,7 +1305,7 @@ onUnmounted(() => {
       <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
       <!-- Era Portrait -->
-      <section class="px-8 py-14">
+      <section class="px-4 sm:px-8 py-14">
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-10">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C]">时代画像</h2>
@@ -1402,7 +1402,7 @@ onUnmounted(() => {
       <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
       <!-- Data Insights -->
-      <section class="px-8 py-14 bg-[#F5F2EC]/50">
+      <section class="px-4 sm:px-8 py-14 bg-[#F5F2EC]/50">
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-10">
             <h2 class="font-calligraphy text-2xl text-[#2C2C2C]">时代数据洞察</h2>
@@ -1569,7 +1569,7 @@ onUnmounted(() => {
           </div>
 
           <!-- Bottom stats row -->
-          <div class="grid grid-cols-4 gap-4">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             <div class="bg-white/60 border border-[#D8B26A]/20 rounded-md p-5 text-center">
               <svg class="w-6 h-6 mx-auto mb-2 text-[#355C5A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
               <div class="font-calligraphy text-3xl text-[#355C5A] mb-1">{{ dynastyPersons.length }}</div>
@@ -1597,7 +1597,7 @@ onUnmounted(() => {
       <div class="w-full h-px bg-gradient-to-r from-transparent via-[#D8B26A]/30 to-transparent"></div>
 
       <!-- Explore -->
-      <section class="px-8 py-14">
+      <section class="px-4 sm:px-8 py-14">
         <div class="max-w-7xl mx-auto">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div 

@@ -73,7 +73,7 @@ const navigateToPerson = (id: number) => {
     <div class="fixed inset-0 pointer-events-none opacity-40" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22 viewBox=%220 0 100 100%22%3E%3Cfill-rule=%22evenodd%22 clip-rule=%22evenodd%22 d=%22M0 0h100v100H0z%22 fill=%22%23F8F6F2%22/%3E%3Cpath d=%22M20 30c5-5 10-5 15 0s10 5 15 0 10-5 15 0 10 5 15 0 10-5 15 0%22 fill=%22none%22 stroke=%22%23D8B26A%22 stroke-width=%220.3%22 opacity=%220.3%22/%3E%3C/svg%3E');"></div>
 
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -81,8 +81,8 @@ const navigateToPerson = (id: number) => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60" v-if="dynasty">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60" v-if="dynasty">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/timeline')">中国历史</span>
@@ -99,7 +99,7 @@ const navigateToPerson = (id: number) => {
 
     
 
-    <section class="pt-8 pb-12 px-8">
+    <section class="pt-8 pb-12 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto">
         <div 
           class="mb-12"

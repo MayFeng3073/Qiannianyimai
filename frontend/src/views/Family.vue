@@ -122,7 +122,7 @@ function gotoHistory(link: HistoryLink) {
 
     <!-- 顶部导航 -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-7xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -130,8 +130,8 @@ function gotoHistory(link: HistoryLink) {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="text-[#2C2C2C] font-medium">家族记忆</span>
@@ -141,15 +141,15 @@ function gotoHistory(link: HistoryLink) {
     </nav>
 
     <!-- 页头 -->
-    <section class="pt-16 pb-2 px-8">
+    <section class="pt-16 pb-2 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto text-center" :class="isLoaded ? 'animate-fade-up' : 'opacity-0'">
-        <h1 class="font-serif text-4xl md:text-5xl text-ink-black mb-3">家族记忆</h1>
+        <h1 class="font-serif text-3xl md:text-5xl text-ink-black mb-3">家族记忆</h1>
         <p class="text-ink-black/50">建立属于你的家族树，在家人的故事中看见时代的痕迹</p>
       </div>
     </section>
 
     <!-- 操作栏（无卡片底，宽度80%，上下留白加大） -->
-    <section class="px-8 pt-10 pb-6">
+    <section class="px-4 sm:px-8 pt-10 pb-6">
       <div class="max-w-[1024px] mx-auto">
         <div
           class="flex flex-wrap items-center gap-3"
@@ -194,7 +194,7 @@ function gotoHistory(link: HistoryLink) {
     </section>
 
     <!-- 概览 -->
-    <section class="px-8">
+    <section class="px-4 sm:px-8">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-6 flex-wrap text-sm text-ink-black/50">
           <span><b class="text-ink-black font-serif text-base mr-1">{{ stats.members }}</b>位家人</span>
@@ -209,7 +209,7 @@ function gotoHistory(link: HistoryLink) {
     </section>
 
     <!-- 示例数据提示（数据较少时引导载入，便于预览完整效果） -->
-    <section v-if="isLoaded && members.length <= 2" class="px-8 mt-5">
+    <section v-if="isLoaded && members.length <= 2" class="px-4 sm:px-8 mt-5">
       <div class="max-w-7xl mx-auto">
         <div class="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-dai-blue/25 bg-dai-blue/5 px-5 py-3 text-sm">
           <svg class="w-4 h-4 text-dai-blue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -226,7 +226,7 @@ function gotoHistory(link: HistoryLink) {
     </section>
 
     <!-- 家族树 -->
-    <section class="px-8 py-8">
+    <section class="px-4 sm:px-8 py-8">
       <div class="max-w-7xl mx-auto">
         <h2 class="font-serif text-2xl text-ink-black mb-4 flex items-center gap-2">
           我的家族树
@@ -258,7 +258,7 @@ function gotoHistory(link: HistoryLink) {
     </section>
 
     <!-- 家族历史足迹 -->
-    <section class="px-8 pb-16">
+    <section class="px-4 sm:px-8 pb-16">
       <div class="max-w-7xl mx-auto">
         <h2 class="font-serif text-2xl text-ink-black mb-4">家族历史足迹</h2>
         <div class="glass-card rounded-2xl p-6">

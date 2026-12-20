@@ -125,7 +125,7 @@ const inputCls = 'w-full px-4 py-2.5 rounded-xl bg-white border border-ink-black
 
     <!-- 顶部导航 -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-5xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-5xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -133,8 +133,8 @@ const inputCls = 'w-full px-4 py-2.5 rounded-xl bg-white border border-ink-black
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="hover:text-[#355C5A] cursor-pointer" @click="router.push('/family')">家族记忆</span>
@@ -145,10 +145,10 @@ const inputCls = 'w-full px-4 py-2.5 rounded-xl bg-white border border-ink-black
       </div>
     </nav>
 
-    <section class="pt-12 pb-16 px-8">
+    <section class="pt-12 pb-16 px-4 sm:px-8">
       <div class="max-w-5xl mx-auto">
         <!-- 页头 -->
-        <div class="flex items-center justify-between mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
           <div>
             <h1 class="font-serif text-3xl text-ink-black">家族管理</h1>
             <p class="mt-1 text-sm text-ink-black/45">管理家人资料、调整家庭关系、备份与清空数据</p>

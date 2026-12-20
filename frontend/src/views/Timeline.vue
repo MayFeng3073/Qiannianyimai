@@ -117,8 +117,8 @@ onMounted(async () => {
             </div>
             <span class="font-calligraphy text-xl text-[#2C2C2C]">千年一脉</span>
           </div>
-          <div class="h-5 w-px bg-[#D8B26A]/30"></div>
-          <div class="text-sm text-[#4A4A3A]/60">
+          <div class="hidden md:block h-5 w-px bg-[#D8B26A]/30"></div>
+          <div class="hidden md:block text-sm text-[#4A4A3A]/60">
             <span class="hover:text-[#355C5A] cursor-pointer transition-colors" @click="router.push('/')">首页</span>
             <span class="mx-1.5 text-[#D8B26A]/40">›</span>
             <span class="text-[#2C2C2C] font-medium">中国历史</span>

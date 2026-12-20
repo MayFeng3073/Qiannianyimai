@@ -289,7 +289,7 @@ const labelCls = 'block text-xs text-ink-black/50 mb-1.5'
 
     <!-- 顶部导航 -->
     <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#F8F6F2]/85 border-b border-[#D8B26A]/20">
-      <div class="max-w-4xl mx-auto px-8 py-3 flex items-center justify-between">
+      <div class="max-w-4xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between">
         <div class="flex items-center gap-6">
           <div class="flex items-center gap-2 cursor-pointer" @click="router.push('/')">
             <div class="w-8 h-8 rounded-full bg-[#C34739] flex items-center justify-center">
@@ -310,7 +310,7 @@ const labelCls = 'block text-xs text-ink-black/50 mb-1.5'
     </nav>
 
     <!-- 页头 -->
-    <section class="pt-12 pb-6 px-8">
+    <section class="pt-12 pb-6 px-4 sm:px-8">
       <div class="max-w-4xl mx-auto flex items-center justify-between">
         <div>
           <h1 class="font-serif text-3xl text-ink-black">{{ isEdit ? '编辑家人' : '添加家人' }}</h1>
@@ -328,7 +328,7 @@ const labelCls = 'block text-xs text-ink-black/50 mb-1.5'
       </div>
     </section>
 
-    <section class="px-8 pb-16">
+    <section class="px-4 sm:px-8 pb-16">
       <div class="max-w-4xl mx-auto space-y-6">
 
         <!-- 基本信息 -->
