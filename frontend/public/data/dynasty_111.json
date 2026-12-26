@@ -13872,29 +13872,29 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "完成"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "杨勇",
-            "role": "参与"
+            "role": "亲预朝议"
           },
           {
             "name": "杨广",
-            "role": "参与"
+            "role": "亲预朝议"
           },
           {
             "name": "独孤伽罗",
-            "role": "支持"
+            "role": "亲预朝议"
           },
           {
             "name": "高颎",
-            "role": "支持"
+            "role": "参预机要"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -14044,29 +14044,29 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "苏威",
-            "role": "推动"
+            "role": "决策推行"
           },
           {
             "name": "牛弘",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "李德林",
-            "role": "推动"
+            "role": "决策推行"
           }
         ],
         "participants": [
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -14223,29 +14223,29 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "杨素",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "贺若弼",
-            "role": "胜利方"
+            "role": "坐镇中军"
           },
           {
             "name": "韩擒虎",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "杨爽",
-            "role": "领导"
+            "role": "调度诸军"
           }
         ],
         "participants": [
           {
             "name": "陈棱",
-            "role": "参与"
+            "role": "领兵参战"
           }
         ],
         "opponents": [],
@@ -14413,33 +14413,33 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "苏威",
-            "role": "推动"
+            "role": "决策推行"
           },
           {
             "name": "牛弘",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "李德林",
-            "role": "推动"
+            "role": "决策推行"
           }
         ],
         "participants": [
           {
             "name": "独孤伽罗",
-            "role": "支持"
+            "role": "亲预朝议"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -14588,23 +14588,23 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "苏威",
-            "role": "推动"
+            "role": "决策推行"
           },
           {
             "name": "牛弘",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "李德林",
-            "role": "推动"
+            "role": "决策推行"
           }
         ],
         "participants": [],
@@ -14755,29 +14755,29 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "牛弘",
-            "role": "推动"
+            "role": "决策推行"
           },
           {
             "name": "李德林",
-            "role": "推动"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "苏威",
-            "role": "支持"
+            "role": "参预机要"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -14937,32 +14937,32 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "推动"
+            "role": "倡行教化"
           },
           {
             "name": "杨广",
-            "role": "推动"
+            "role": "倡行教化"
           }
         ],
         "participants": [
           {
             "name": "刘焯",
-            "role": "参与"
+            "role": "从学受业"
           },
           {
             "name": "牛弘",
-            "role": "支持"
+            "role": "参预编修"
           }
         ],
         "opponents": [],
         "affected": [
           {
             "name": "王通",
-            "role": "受影响"
+            "role": "士林震动"
           },
           {
             "name": "陆法言",
-            "role": "受影响"
+            "role": "士林震动"
           }
         ]
       },
@@ -15112,25 +15112,25 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           },
           {
             "name": "苏威",
-            "role": "推动"
+            "role": "决策推行"
           }
         ],
         "participants": [
           {
             "name": "牛弘",
-            "role": "参与"
+            "role": "参预机要"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -15281,21 +15281,21 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "诏令推行"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持推行"
           }
         ],
         "participants": [
           {
             "name": "苏威",
-            "role": "支持"
+            "role": "督办执行"
           },
           {
             "name": "牛弘",
-            "role": "支持"
+            "role": "核查账籍"
           }
         ],
         "opponents": [],
@@ -15444,25 +15444,25 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "宇文恺",
-            "role": "完成"
+            "role": "以技术受任"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "宇文述",
-            "role": "参与"
+            "role": "以军功受封"
           },
           {
             "name": "牛弘",
-            "role": "支持"
+            "role": "参预机要"
           }
         ],
         "opponents": [],
@@ -15622,29 +15622,29 @@
         "leaders": [
           {
             "name": "杨坚",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "高颎",
-            "role": "推动"
+            "role": "居中调度"
           },
           {
             "name": "杨素",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "长孙晟",
-            "role": "推动"
+            "role": "坐镇中军"
           },
           {
             "name": "史万岁",
-            "role": "胜利方"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "达奚长儒",
-            "role": "参与"
+            "role": "领兵参战"
           }
         ],
         "opponents": [],
@@ -15804,31 +15804,31 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "完成"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "杨坚",
-            "role": "继承"
+            "role": "亲预朝议"
           },
           {
             "name": "杨勇",
-            "role": "继承"
+            "role": "亲预朝议"
           },
           {
             "name": "独孤伽罗",
-            "role": "支持"
+            "role": "亲预朝议"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [
           {
             "name": "高颎",
-            "role": "反对"
+            "role": "上疏谏阻"
           }
         ],
         "affected": []
@@ -15986,25 +15986,25 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "主持朝政"
           },
           {
             "name": "宇文恺",
-            "role": "完成"
+            "role": "以技术受任"
           },
           {
             "name": "裴矩",
-            "role": "推动"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "张衡",
-            "role": "参与"
+            "role": "督造工程"
           },
           {
             "name": "杨素",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [],
@@ -16171,29 +16171,29 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "诏令推行"
           },
           {
             "name": "宇文恺",
-            "role": "推动"
+            "role": "主管财政"
           }
         ],
         "participants": [
           {
             "name": "张衡",
-            "role": "参与"
+            "role": "督办执行"
           },
           {
             "name": "宇文述",
-            "role": "参与"
+            "role": "督运军资"
           },
           {
             "name": "裴矩",
-            "role": "支持"
+            "role": "督办执行"
           },
           {
             "name": "牛弘",
-            "role": "支持"
+            "role": "核查账籍"
           }
         ],
         "opponents": [],
@@ -16360,29 +16360,29 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "裴矩",
-            "role": "推动"
+            "role": "居中调度"
           },
           {
             "name": "宇文述",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "杨义臣",
-            "role": "胜利方"
+            "role": "坐镇中军"
           }
         ],
         "participants": [
           {
             "name": "周法尚",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "长孙晟",
-            "role": "支持"
+            "role": "率部参战"
           }
         ],
         "opponents": [],
@@ -16541,25 +16541,25 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "主持会盟"
           },
           {
             "name": "裴矩",
-            "role": "推动"
+            "role": "主持谈判"
           }
         ],
         "participants": [
           {
             "name": "长孙晟",
-            "role": "影响"
+            "role": "随行使卫"
           },
           {
             "name": "杨义臣",
-            "role": "参与"
+            "role": "随行使卫"
           },
           {
             "name": "宇文述",
-            "role": "参与"
+            "role": "随行使卫"
           }
         ],
         "opponents": [],
@@ -16720,33 +16720,33 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "宇文述",
-            "role": "领导"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "来护儿",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "宇文恺",
-            "role": "参与"
+            "role": "督造军械"
           },
           {
             "name": "杨义臣",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "周法尚",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "杨玄感",
-            "role": "参与"
+            "role": "领兵参战"
           }
         ],
         "opponents": [],
@@ -16913,31 +16913,31 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "来护儿",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "杨义臣",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "周法尚",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "陈棱",
-            "role": "参与"
+            "role": "领兵参战"
           }
         ],
         "opponents": [
           {
             "name": "宇文述",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -17097,36 +17097,36 @@
         "leaders": [
           {
             "name": "杨玄感",
-            "role": "领导"
+            "role": "统帅全军"
           },
           {
             "name": "李密",
-            "role": "推动"
+            "role": "坐镇中军"
           }
         ],
         "participants": [],
         "opponents": [
           {
             "name": "杨广",
-            "role": "反对"
+            "role": "敌对一方"
           },
           {
             "name": "虞世基",
-            "role": "反对"
+            "role": "敌对一方"
           },
           {
             "name": "宇文述",
-            "role": "反对"
+            "role": "领兵拒战"
           },
           {
             "name": "卫玄",
-            "role": "反对"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "杨素",
-            "role": "受影响"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -17292,36 +17292,36 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "宇文述",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "来护儿",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "杨义臣",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "周法尚",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "陈棱",
-            "role": "参与"
+            "role": "率部参战"
           }
         ],
         "opponents": [],
         "affected": [
           {
             "name": "杨玄感",
-            "role": "受影响"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -17479,31 +17479,31 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "王薄",
-            "role": "领导"
+            "role": "统帅全军"
           },
           {
             "name": "刘霸道",
-            "role": "领导"
+            "role": "坐镇中军"
           },
           {
             "name": "杨义臣",
-            "role": "胜利方"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "裴仁基",
-            "role": "参与"
+            "role": "领兵参战"
           }
         ],
         "opponents": [
           {
             "name": "张须陀",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -17654,29 +17654,29 @@
         "leaders": [
           {
             "name": "杨广",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "宇文述",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "来护儿",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "杨义臣",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "周法尚",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "陈棱",
-            "role": "参与"
+            "role": "率部参战"
           }
         ],
         "opponents": [],
@@ -17836,31 +17836,31 @@
         "leaders": [
           {
             "name": "翟让",
-            "role": "领导"
+            "role": "统帅全军"
           },
           {
             "name": "李密",
-            "role": "推动"
+            "role": "坐镇中军"
           }
         ],
         "participants": [
           {
             "name": "单雄信",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "王伯当",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "裴仁基",
-            "role": "支持"
+            "role": "随军征战"
           }
         ],
         "opponents": [
           {
             "name": "张须陀",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -18019,31 +18019,31 @@
         "leaders": [
           {
             "name": "李密",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "裴仁基",
-            "role": "胜利方"
+            "role": "坐镇中军"
           }
         ],
         "participants": [
           {
             "name": "翟让",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "单雄信",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "王伯当",
-            "role": "参与"
+            "role": "随军征战"
           }
         ],
         "opponents": [
           {
             "name": "杨义臣",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -18198,30 +18198,27 @@
         "leaders": [
           {
             "name": "窦建德",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "刘黑闼",
-            "role": "参与",
-            "cross_dynasty": "唐·待接入"
+            "role": "随行众人"
           },
           {
             "name": "凌敬",
-            "role": "参与",
-            "cross_dynasty": "唐·待接入"
+            "role": "随行众人"
           },
           {
             "name": "范愿",
-            "role": "参与",
-            "cross_dynasty": "唐·待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "杨义臣",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -18361,31 +18358,31 @@
         "leaders": [
           {
             "name": "薛举",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "薛仁杲",
-            "role": "参与"
+            "role": "统兵参战"
           },
           {
             "name": "李轨",
-            "role": "盟友"
+            "role": "统兵参战"
           },
           {
             "name": "梁师都",
-            "role": "盟友"
+            "role": "统兵参战"
           },
           {
             "name": "刘武周",
-            "role": "盟友"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "杨广",
-            "role": "反对"
+            "role": "敌对一方"
           }
         ],
         "affected": []
@@ -18544,31 +18541,31 @@
         "leaders": [
           {
             "name": "刘武周",
-            "role": "领导"
+            "role": "决策出兵"
           },
           {
             "name": "宋金刚",
-            "role": "推动"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "薛举",
-            "role": "盟友"
+            "role": "统兵参战"
           },
           {
             "name": "梁师都",
-            "role": "盟友"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "王仁恭",
-            "role": "失败方"
+            "role": "领兵拒战"
           },
           {
             "name": "杨广",
-            "role": "反对"
+            "role": "敌对一方"
           }
         ],
         "affected": []
@@ -18727,31 +18724,31 @@
         "leaders": [
           {
             "name": "萧铣",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "杜伏威",
-            "role": "盟友"
+            "role": "领兵参战"
           },
           {
             "name": "沈法兴",
-            "role": "盟友"
+            "role": "率部参战"
           },
           {
             "name": "萧皇后",
-            "role": "亲属"
+            "role": "随军谋议"
           }
         ],
         "opponents": [
           {
             "name": "王世充",
-            "role": "反对"
+            "role": "敌对一方"
           },
           {
             "name": "杨广",
-            "role": "反对"
+            "role": "敌对一方"
           }
         ],
         "affected": []
@@ -18906,30 +18903,27 @@
         "leaders": [
           {
             "name": "李渊",
-            "role": "领导",
-            "cross_dynasty": "唐·待接入"
+            "role": "决策出兵"
           },
           {
             "name": "刘文静",
-            "role": "推动",
-            "cross_dynasty": "唐·待接入"
+            "role": "居中调度"
           }
         ],
         "participants": [
           {
             "name": "裴寂",
-            "role": "支持",
-            "cross_dynasty": "唐·待接入"
+            "role": "随军谋议"
           }
         ],
         "opponents": [
           {
             "name": "刘武周",
-            "role": "反对"
+            "role": "敌对一方"
           },
           {
             "name": "王仁恭",
-            "role": "反对"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -19075,31 +19069,31 @@
         "leaders": [
           {
             "name": "王世充",
-            "role": "领导"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "窦建德",
-            "role": "盟友"
+            "role": "亲预朝议"
           },
           {
             "name": "杨侗",
-            "role": "支持"
+            "role": "亲预朝议"
           }
         ],
         "opponents": [
           {
             "name": "元文都",
-            "role": "反对"
+            "role": "上疏谏阻"
           },
           {
             "name": "卢楚",
-            "role": "反对"
+            "role": "上疏谏阻"
           },
           {
             "name": "李密",
-            "role": "敌对"
+            "role": "举兵反抗"
           }
         ],
         "affected": []
@@ -19247,34 +19241,33 @@
         "leaders": [
           {
             "name": "王世充",
-            "role": "胜利方"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "王伯当",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "裴仁基",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "李渊",
-            "role": "支持",
-            "cross_dynasty": "唐·待接入"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "李密",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": [
           {
             "name": "单雄信",
-            "role": "受影响"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -19424,35 +19417,31 @@
         "leaders": [
           {
             "name": "窦建德",
-            "role": "完成"
+            "role": "主持朝政"
           },
           {
             "name": "范愿",
-            "role": "推动",
-            "cross_dynasty": "唐·待接入"
+            "role": "主事一方"
           },
           {
             "name": "凌敬",
-            "role": "推动",
-            "cross_dynasty": "唐·待接入"
+            "role": "主事一方"
           },
           {
             "name": "王伏宝",
-            "role": "推动",
-            "cross_dynasty": "唐·待接入"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "刘黑闼",
-            "role": "支持",
-            "cross_dynasty": "唐·待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "李密",
-            "role": "反对"
+            "role": "举兵反抗"
           }
         ],
         "affected": []
@@ -19590,37 +19579,37 @@
         "leaders": [
           {
             "name": "宇文化及",
-            "role": "领导"
+            "role": "以兵柄预政"
           },
           {
             "name": "宇文智及",
-            "role": "推动"
+            "role": "以兵柄预政"
           }
         ],
         "participants": [
           {
             "name": "司马德戡",
-            "role": "参与"
+            "role": "以军功受封"
           }
         ],
         "opponents": [
           {
             "name": "杨广",
-            "role": "失败方"
+            "role": "朝议相争"
           },
           {
             "name": "虞世基",
-            "role": "失败方"
+            "role": "上疏谏阻"
           },
           {
             "name": "裴蕴",
-            "role": "失败方"
+            "role": "上疏谏阻"
           }
         ],
         "affected": [
           {
             "name": "萧皇后",
-            "role": "受影响"
+            "role": "遭贬外放"
           }
         ]
       },
@@ -19769,45 +19758,43 @@
         "leaders": [
           {
             "name": "杨侑",
-            "role": "完成"
+            "role": "主持朝政"
           },
           {
             "name": "宇文化及",
-            "role": "推动"
+            "role": "以兵柄预政"
           },
           {
             "name": "王世充",
-            "role": "推动"
+            "role": "决策推行"
           },
           {
             "name": "刘文静",
-            "role": "推动",
-            "cross_dynasty": "唐·待接入"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "李密",
-            "role": "参与"
+            "role": "以军功受封"
           },
           {
             "name": "窦建德",
-            "role": "参与"
+            "role": "亲预朝议"
           },
           {
             "name": "萧铣",
-            "role": "参与"
+            "role": "亲预朝议"
           },
           {
             "name": "裴寂",
-            "role": "支持",
-            "cross_dynasty": "唐·待接入"
+            "role": "参预机要"
           }
         ],
         "opponents": [
           {
             "name": "杨广",
-            "role": "失败方"
+            "role": "朝议相争"
           }
         ],
         "affected": []
