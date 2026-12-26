@@ -8026,19 +8026,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
-        },
-        {
-          "name": "社会影响",
           "score": 98
         },
         {
+          "name": "社会影响",
+          "score": 95
+        },
+        {
           "name": "文化影响",
-          "score": 99
+          "score": 96
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 98,
           "description": "皇帝制度成为此后中国古代王朝长期沿用的最高政治制度之一。"
         }
       ],
@@ -8211,19 +8211,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 98
         },
         {
           "name": "社会影响",
-          "score": 99
+          "score": 94
         },
         {
           "name": "文化影响",
-          "score": 96
+          "score": 94
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 98,
           "description": "郡县制成为中国古代中央集权国家的重要地方行政模式。"
         }
       ],
@@ -8385,19 +8385,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 99
-        },
-        {
-          "name": "社会影响",
           "score": 96
         },
         {
+          "name": "社会影响",
+          "score": 93
+        },
+        {
           "name": "文化影响",
-          "score": 94
+          "score": 92
         },
         {
           "name": "历史影响",
-          "score": 98,
+          "score": 96,
           "description": "奠定后世中央官僚机构发展的重要基础。"
         }
       ],
@@ -8716,11 +8716,11 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 96
+          "score": 94
         },
         {
           "name": "社会影响",
-          "score": 98
+          "score": 94
         },
         {
           "name": "文化影响",
@@ -8728,7 +8728,7 @@
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 95,
           "description": "推动统一市场形成，对后世货币制度影响深远。"
         }
       ],
@@ -8852,19 +8852,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 97
+          "score": 95
         },
         {
           "name": "社会影响",
-          "score": 97
+          "score": 93
         },
         {
           "name": "文化影响",
-          "score": 92
+          "score": 91
         },
         {
           "name": "历史影响",
-          "score": 98,
+          "score": 95,
           "description": "为统一经济管理和市场交易提供共同标准。"
         }
       ],
@@ -8994,19 +8994,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 99
+          "score": 96
         },
         {
           "name": "社会影响",
-          "score": 95
+          "score": 92
         },
         {
           "name": "文化影响",
-          "score": 94
+          "score": 92
         },
         {
           "name": "历史影响",
-          "score": 98,
+          "score": 96,
           "description": "推动统一法律秩序形成，也成为后世研究秦代社会的重要资料。"
         }
       ],
@@ -9168,19 +9168,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 97
+          "score": 90
         },
         {
           "name": "社会影响",
-          "score": 94
+          "score": 88
         },
         {
           "name": "文化影响",
-          "score": 99
+          "score": 92
         },
         {
           "name": "历史影响",
-          "score": 98,
+          "score": 90,
           "description": "强化皇帝权威，留下大量秦代刻石等重要历史遗存。"
         }
       ],
@@ -9340,15 +9340,15 @@
         },
         {
           "name": "社会影响",
-          "score": 87
+          "score": 86
         },
         {
           "name": "文化影响",
-          "score": 96
+          "score": 90
         },
         {
           "name": "历史影响",
-          "score": 90,
+          "score": 87,
           "description": "成为秦代方术文化和中国早期海外传说的重要组成部分。"
         }
       ],
@@ -9519,15 +9519,15 @@
         },
         {
           "name": "社会影响",
-          "score": 98
+          "score": 96
         },
         {
           "name": "文化影响",
-          "score": 99
+          "score": 96
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 97,
           "description": "加强北方边防，也成为秦帝国大规模工程建设的代表。"
         }
       ],
@@ -9689,19 +9689,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 97
+          "score": 94
         },
         {
           "name": "社会影响",
-          "score": 96
+          "score": 94
         },
         {
           "name": "文化影响",
-          "score": 92
+          "score": 90
         },
         {
           "name": "历史影响",
-          "score": 98,
+          "score": 95,
           "description": "加强帝国各地区之间的交通和行政联系。"
         }
       ],
@@ -9847,19 +9847,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 91
+          "score": 90
         },
         {
           "name": "社会影响",
-          "score": 98
+          "score": 96
         },
         {
           "name": "文化影响",
-          "score": 99
+          "score": 96
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 96,
           "description": "沟通长江与珠江水系，对岭南开发和交通产生长期影响。"
         }
       ],
@@ -9997,19 +9997,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 90
+          "score": 86
         },
         {
           "name": "社会影响",
-          "score": 97
+          "score": 93
         },
         {
           "name": "文化影响",
-          "score": 96
+          "score": 92
         },
         {
           "name": "历史影响",
-          "score": 92,
+          "score": 88,
           "description": "成为秦代大型宫殿工程和秦朝徭役制度的重要历史象征。"
         }
       ],
@@ -10152,19 +10152,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 92
+          "score": 90
         },
         {
           "name": "社会影响",
-          "score": 97
+          "score": 94
         },
         {
           "name": "文化影响",
-          "score": 100
+          "score": 99
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 95,
           "description": "展现秦代陵墓制度、工程技术和国家组织能力。"
         }
       ],
@@ -10321,19 +10321,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 96
+          "score": 94
         },
         {
           "name": "社会影响",
-          "score": 96
+          "score": 94
         },
         {
           "name": "文化影响",
-          "score": 91
+          "score": 90
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 96,
           "description": "扩大秦帝国北部疆域，强化北方防御体系。"
         }
       ],
@@ -10511,19 +10511,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 94
+          "score": 92
         },
         {
           "name": "社会影响",
-          "score": 94
+          "score": 93
         },
         {
           "name": "文化影响",
-          "score": 94
+          "score": 93
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 96,
           "description": "推动岭南地区纳入秦帝国疆域，扩大统一国家范围。"
         }
       ],
@@ -10690,19 +10690,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 96
+          "score": 93
         },
         {
           "name": "社会影响",
-          "score": 95
+          "score": 92
         },
         {
           "name": "文化影响",
-          "score": 94
+          "score": 92
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 95,
           "description": "推动岭南进入统一国家行政体系，对后世岭南开发产生影响。"
         }
       ],
@@ -10875,19 +10875,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 96
-        },
-        {
-          "name": "社会影响",
           "score": 94
         },
         {
+          "name": "社会影响",
+          "score": 92
+        },
+        {
           "name": "文化影响",
-          "score": 100
+          "score": 98
         },
         {
           "name": "历史影响",
-          "score": 97,
+          "score": 94,
           "description": "成为秦朝文化与思想政策的重要象征，对后世历史记忆影响深远。"
         }
       ],
@@ -11066,19 +11066,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 88
         },
         {
           "name": "社会影响",
-          "score": 99
+          "score": 90
         },
         {
           "name": "文化影响",
-          "score": 95
+          "score": 86
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 90,
           "description": "改变秦帝国最高权力继承格局，加速秦朝政治危机。"
         }
       ],
@@ -11257,19 +11257,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 88
         },
         {
           "name": "社会影响",
-          "score": 98
+          "score": 89
         },
         {
           "name": "文化影响",
-          "score": 91
+          "score": 84
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 88,
           "description": "加剧秦朝政治腐败和统治危机，成为秦亡的重要背景之一。"
         }
       ],
@@ -11437,19 +11437,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 99
+          "score": 86
         },
         {
           "name": "社会影响",
-          "score": 96
+          "score": 88
         },
         {
           "name": "文化影响",
-          "score": 91
+          "score": 86
         },
         {
           "name": "历史影响",
-          "score": 99,
+          "score": 88,
           "description": "标志秦朝中央政治斗争进一步恶化，也改变秦末政局。"
         }
       ],
@@ -11617,19 +11617,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 85
         },
         {
           "name": "社会影响",
-          "score": 97
+          "score": 87
         },
         {
           "name": "文化影响",
-          "score": 92
+          "score": 84
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 86,
           "description": "标志秦朝最高统治集团彻底分裂，灭亡已不可逆转。"
         }
       ],
@@ -11797,19 +11797,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 98
-        },
-        {
-          "name": "社会影响",
-          "score": 100
-        },
-        {
-          "name": "文化影响",
           "score": 96
         },
         {
+          "name": "社会影响",
+          "score": 98
+        },
+        {
+          "name": "文化影响",
+          "score": 94
+        },
+        {
           "name": "历史影响",
-          "score": 100,
+          "score": 98,
           "description": "引发秦末大规模反秦运动，成为秦朝覆亡的重要起点。"
         }
       ],
@@ -11982,19 +11982,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 95
-        },
-        {
-          "name": "社会影响",
-          "score": 94
-        },
-        {
-          "name": "文化影响",
           "score": 90
         },
         {
+          "name": "社会影响",
+          "score": 90
+        },
+        {
+          "name": "文化影响",
+          "score": 88
+        },
+        {
           "name": "历史影响",
-          "score": 98,
+          "score": 92,
           "description": "暂时挽救秦朝军事局势，但未能改变秦朝最终灭亡。"
         }
       ],
@@ -12171,19 +12171,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 98
+          "score": 96
         },
         {
           "name": "社会影响",
-          "score": 99
+          "score": 96
         },
         {
           "name": "文化影响",
-          "score": 98
+          "score": 96
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 98,
           "description": "秦朝军事力量遭受决定性打击，成为秦朝灭亡的重要转折点。"
         }
       ],
@@ -12337,19 +12337,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 99
-        },
-        {
-          "name": "社会影响",
-          "score": 98
-        },
-        {
-          "name": "文化影响",
           "score": 94
         },
         {
+          "name": "社会影响",
+          "score": 93
+        },
+        {
+          "name": "文化影响",
+          "score": 90
+        },
+        {
           "name": "历史影响",
-          "score": 100,
+          "score": 96,
           "description": "直接导致秦朝中央政权在关中瓦解，并开启楚汉争霸。"
         }
       ],
@@ -12498,19 +12498,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 90
         },
         {
           "name": "社会影响",
-          "score": 97
+          "score": 92
         },
         {
           "name": "文化影响",
-          "score": 93
+          "score": 88
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 92,
           "description": "标志秦朝统治在关中正式结束，是秦朝灭亡的直接节点。"
         }
       ],
@@ -12634,19 +12634,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 100
+          "score": 98
         },
         {
           "name": "社会影响",
-          "score": 100
+          "score": 96
         },
         {
           "name": "文化影响",
-          "score": 100
+          "score": 86
         },
         {
           "name": "历史影响",
-          "score": 100,
+          "score": 99,
           "description": "秦朝虽然仅存在十余年，却深刻影响此后中国政治制度和国家形态。"
         }
       ],
