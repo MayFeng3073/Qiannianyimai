@@ -2,6 +2,7 @@
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { getStats } from '@/services/familyStore'
+import HistoryImage from '@/components/HistoryImage.vue'
 import {
   INTEREST_TAGS,
   MAX_BATCH,
@@ -290,6 +291,11 @@ const imageFor = (name: string, kind: 'person' | 'event' | 'dynasty') => {
   return `https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=${encodeURIComponent(phrase)}&image_size=${size}`
 }
 
+/** 预取配图：只触发浏览器缓存，不插入 DOM */
+const prefetchImage = (name: string, kind: 'person' | 'event' | 'dynasty') => {
+  const img = new Image()
+  img.src = imageFor(name, kind)
+}
 /* ---------------- 继续探索：日期种子 + 内容关联的确定性推荐 ---------------- */
 const mulberry32 = (seed: number) => {
   let a = seed >>> 0
@@ -489,10 +495,21 @@ const currentRec = computed<RecCandidate | null>(() => {
 
 watch(currentRec, cur => {
   if (cur) markShown(cur.type, cur.id)
+  // 预取后面两张卡片的图，点「换一个」时多半已进浏览器缓存
+  const list = recList.value
+  for (let i = batch.value + 1; i <= batch.value + 2; i++) {
+    const next = list[i]
+    if (next) prefetchImage(next.name, next.type)
+  }
 })
 
-const toggleTag = (id: InterestTag) => {
-  const i = pickedTags.value.indexOf(id)
+// 另外两张卡也提前取图，避免首屏一块一块地慢慢加载
+watch([dailyEvent, hotPersons], () => {
+  if (dailyEvent.value) prefetchImage(dailyEvent.value.n, 'event')
+  for (const p of hotPersons.value) prefetchImage(p.n, 'person')
+})
+
+const toggleTag = (id: InterestTag) => {  const i = pickedTags.value.indexOf(id)
   if (i >= 0) pickedTags.value.splice(i, 1)
   else pickedTags.value.push(id)
 }
@@ -937,10 +954,11 @@ const openDailyEvent = () => {
             </div>
             <div class="p-4 flex flex-col flex-1">
               <div class="h-36 rounded-md overflow-hidden mb-3">
-                <img 
-                  :src="dailyEvent ? imageFor(dailyEvent.n, 'event') : ''"
-                  :alt="dailyEvent ? dailyEvent.n : '每日一史'"
-                  class="w-full h-full object-cover"
+                <HistoryImage
+                  v-if="dailyEvent"
+                  :src="imageFor(dailyEvent.n, 'event')"
+                  :name="dailyEvent.n"
+                  :label="dailyEvent.s.split(' · ').pop() || ''"
                 />
               </div>
               <template v-if="dailyEvent">
@@ -974,7 +992,12 @@ const openDailyEvent = () => {
                   class="cursor-pointer"
                 >
                   <div class="aspect-[3/4] rounded-md overflow-hidden mb-2 bg-[#F5F2EC]">
-                    <img :src="imageFor(person.n, 'person')" :alt="person.n" class="w-full h-full object-cover" />
+                    <HistoryImage
+                      :src="imageFor(person.n, 'person')"
+                      :name="person.n"
+                      :label="person.s.split(' · ')[0]"
+                      seal-class="text-2xl"
+                    />
                   </div>
                   <div class="text-center">
                     <span class="text-xs text-[#2C2C2C] block font-medium">{{ person.n }}</span>
@@ -1005,7 +1028,7 @@ const openDailyEvent = () => {
                 class="flex items-center gap-3 text-[11px] text-[#4A4A3A]/50"
               >
                 <button @click="dislikeRec" class="hover:text-[#C34739] transition-colors">不感兴趣</button>
-                <button @click="nextBatch" class="hover:text-[#355C5A] transition-colors">换一批</button>
+                <button @click="nextBatch" class="hover:text-[#355C5A] transition-colors">换一个</button>
               </div>
             </div>
             <div class="p-4 flex flex-col flex-1">
@@ -1040,10 +1063,10 @@ const openDailyEvent = () => {
               </template>
               <template v-else-if="currentRec">
                 <div class="h-36 rounded-md overflow-hidden mb-3">
-                  <img
+                  <HistoryImage
                     :src="imageFor(currentRec.name, currentRec.type)"
-                    :alt="currentRec.name"
-                    class="w-full h-full object-cover"
+                    :name="currentRec.name"
+                    :label="currentRec.dynastyName"
                   />
                 </div>
                 <div class="text-[11px] text-[#D8B26A] mb-1 truncate">{{ currentRec.reason }}</div>
