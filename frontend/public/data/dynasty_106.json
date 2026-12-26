@@ -8026,7 +8026,7 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 98
+          "score": 100
         },
         {
           "name": "社会影响",
@@ -8211,7 +8211,7 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 98
+          "score": 100
         },
         {
           "name": "社会影响",
@@ -11066,19 +11066,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 88
+          "score": 95
         },
         {
           "name": "社会影响",
-          "score": 90
+          "score": 88
         },
         {
           "name": "文化影响",
-          "score": 86
+          "score": 84
         },
         {
           "name": "历史影响",
-          "score": 90,
+          "score": 94,
           "description": "改变秦帝国最高权力继承格局，加速秦朝政治危机。"
         }
       ],
@@ -11257,19 +11257,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 88
+          "score": 92
         },
         {
           "name": "社会影响",
-          "score": 89
+          "score": 86
         },
         {
           "name": "文化影响",
-          "score": 84
+          "score": 82
         },
         {
           "name": "历史影响",
-          "score": 88,
+          "score": 89,
           "description": "加剧秦朝政治腐败和统治危机，成为秦亡的重要背景之一。"
         }
       ],
@@ -11437,15 +11437,15 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 86
+          "score": 90
         },
         {
           "name": "社会影响",
-          "score": 88
+          "score": 84
         },
         {
           "name": "文化影响",
-          "score": 86
+          "score": 85
         },
         {
           "name": "历史影响",
@@ -11617,19 +11617,19 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 85
-        },
-        {
-          "name": "社会影响",
           "score": 87
         },
         {
-          "name": "文化影响",
+          "name": "社会影响",
           "score": 84
         },
         {
+          "name": "文化影响",
+          "score": 82
+        },
+        {
           "name": "历史影响",
-          "score": 86,
+          "score": 85,
           "description": "标志秦朝最高统治集团彻底分裂，灭亡已不可逆转。"
         }
       ],
@@ -12498,15 +12498,15 @@
       "impacts": [
         {
           "name": "政治影响",
-          "score": 90
+          "score": 93
         },
         {
           "name": "社会影响",
-          "score": 92
+          "score": 90
         },
         {
           "name": "文化影响",
-          "score": 88
+          "score": 86
         },
         {
           "name": "历史影响",
