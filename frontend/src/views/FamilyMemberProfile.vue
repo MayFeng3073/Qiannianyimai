@@ -7,6 +7,7 @@ import {
 } from '@/services/familyStore'
 import { resolveHistoryLink, recommendHistory, extractYear, type HistoryTargetInfo } from '@/services/historyResolver'
 import type { FamilyMember, FamilyRelation, LifeEvent, FamilyStory, HistoryLink } from '@/types/family'
+import BackButton from '@/components/BackButton.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -251,7 +252,9 @@ watch(() => route.params.id, () => { load() })
         </div>
       </nav>
 
-      <div class="max-w-6xl mx-auto px-4 sm:px-8 pt-8">
+      <BackButton fallback="/family" label="返回家族记忆" max-width="max-w-6xl" />
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 pt-4">
 
         <!-- 人物信息头（紧凑左右布局 · 编辑档案在右上角） -->
         <section class="relative flex flex-wrap sm:flex-nowrap sm:items-center gap-5 sm:gap-8 pb-4 sm:pb-7 sm:pr-36">
