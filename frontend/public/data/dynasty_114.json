@@ -17350,11 +17350,6 @@
       "person_groups": {
         "leaders": [
           {
-            "name": "赵昀",
-            "role": "领导",
-            "cross_dynasty": "待接入"
-          },
-          {
             "name": "贾似道",
             "role": "支持",
             "cross_dynasty": "待接入"
@@ -17376,10 +17371,6 @@
           {
             "name": "阿术",
             "role": "领导"
-          },
-          {
-            "name": "阿里海牙",
-            "role": "推动"
           }
         ],
         "participants": [
@@ -21246,15 +21237,7 @@
             "role": "领导"
           },
           {
-            "name": "韩林儿",
-            "role": "领导"
-          },
-          {
             "name": "方国珍",
-            "role": "领导"
-          },
-          {
-            "name": "明玉珍",
             "role": "领导"
           },
           {
