@@ -16219,23 +16219,23 @@
         "leaders": [
           {
             "name": "袁世凯",
-            "role": "胜利方"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "黄兴",
-            "role": "参与"
+            "role": "随军谋议"
           },
           {
             "name": "胡汉民",
-            "role": "参与"
+            "role": "督运粮饷"
           }
         ],
         "opponents": [
           {
             "name": "孙中山",
-            "role": "失败方"
+            "role": "敌对一方"
           }
         ],
         "affected": []
@@ -16388,27 +16388,27 @@
         "leaders": [
           {
             "name": "蔡锷",
-            "role": "领导"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "孙中山",
-            "role": "支持"
+            "role": "随军谋议"
           },
           {
             "name": "黄兴",
-            "role": "参与"
+            "role": "督运粮饷"
           }
         ],
         "opponents": [
           {
             "name": "袁世凯",
-            "role": "失败方"
+            "role": "敌对一方"
           },
           {
             "name": "段祺瑞",
-            "role": "反对"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -16588,28 +16588,27 @@
         "leaders": [
           {
             "name": "张作霖",
-            "role": "领导"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "冯玉祥",
-            "role": "推动"
+            "role": "领兵参战"
           },
           {
             "name": "段祺瑞",
-            "role": "支持"
+            "role": "率部参战"
           },
           {
             "name": "阎锡山",
-            "role": "参与"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "吴佩孚",
-            "role": "反对",
-            "cross_dynasty": "待接入"
+            "role": "敌方势力"
           }
         ],
         "affected": []
@@ -16792,35 +16791,35 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "胜利方"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "李宗仁",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "白崇禧",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "何应钦",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "冯玉祥",
-            "role": "支持"
+            "role": "领兵参战"
           },
           {
             "name": "阎锡山",
-            "role": "支持"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "张作霖",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -17008,27 +17007,27 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "胜利方"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "张学良",
-            "role": "支持"
+            "role": "领兵参战"
           }
         ],
         "opponents": [
           {
             "name": "冯玉祥",
-            "role": "失败方"
+            "role": "领兵拒战"
           },
           {
             "name": "阎锡山",
-            "role": "失败方"
+            "role": "敌对一方"
           },
           {
             "name": "李宗仁",
-            "role": "失败方"
+            "role": "据城坚守"
           }
         ],
         "affected": []
@@ -17209,27 +17208,27 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "随军谋议"
           },
           {
             "name": "汪精卫",
-            "role": "参与"
+            "role": "督运粮饷"
           },
           {
             "name": "宋子文",
-            "role": "参与"
+            "role": "随军谋议"
           }
         ],
         "opponents": [
           {
             "name": "张学良",
-            "role": "失败方"
+            "role": "领兵拒战"
           }
         ],
         "affected": []
@@ -17397,29 +17396,29 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "朱德",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "彭德怀",
-            "role": "参与"
+            "role": "率部参战"
           },
           {
             "name": "李宗仁",
-            "role": "参与"
+            "role": "随军征战"
           },
           {
             "name": "张自忠",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "薛岳",
-            "role": "参与"
+            "role": "率部参战"
           }
         ],
         "opponents": [],
@@ -17607,21 +17606,21 @@
         "leaders": [
           {
             "name": "李宗仁",
-            "role": "胜利方"
+            "role": "统帅全军"
           },
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "白崇禧",
-            "role": "参与"
+            "role": "领兵参战"
           },
           {
             "name": "张自忠",
-            "role": "参与"
+            "role": "率部参战"
           }
         ],
         "opponents": [],
@@ -17802,22 +17801,22 @@
         "leaders": [
           {
             "name": "袁世凯",
-            "role": "领导"
+            "role": "主持朝政"
           }
         ],
         "participants": [],
         "opponents": [
           {
             "name": "孙中山",
-            "role": "反对"
+            "role": "上疏谏阻"
           },
           {
             "name": "蔡锷",
-            "role": "反对"
+            "role": "举兵反抗"
           },
           {
             "name": "段祺瑞",
-            "role": "反对"
+            "role": "举兵反抗"
           }
         ],
         "affected": []
@@ -17997,27 +17996,27 @@
         "leaders": [
           {
             "name": "孙中山",
-            "role": "领导"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "胡汉民",
-            "role": "参与"
+            "role": "参预机要"
           },
           {
             "name": "唐绍仪",
-            "role": "支持"
+            "role": "奉诏执行"
           },
           {
             "name": "程潜",
-            "role": "参与"
+            "role": "以军功受封"
           }
         ],
         "opponents": [
           {
             "name": "段祺瑞",
-            "role": "反对"
+            "role": "举兵反抗"
           }
         ],
         "affected": []
@@ -18175,29 +18174,29 @@
         "leaders": [
           {
             "name": "孙中山",
-            "role": "领导"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "廖仲恺",
-            "role": "完成"
+            "role": "参预机要"
           },
           {
             "name": "汪精卫",
-            "role": "参与"
+            "role": "奉诏执行"
           },
           {
             "name": "胡汉民",
-            "role": "参与"
+            "role": "附议朝议"
           },
           {
             "name": "蒋介石",
-            "role": "参与"
+            "role": "亲预朝议"
           },
           {
             "name": "李大钊",
-            "role": "参与"
+            "role": "上书言事"
           }
         ],
         "opponents": [],
@@ -18379,27 +18378,27 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "胜利方"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "何应钦",
-            "role": "支持"
+            "role": "以军功受封"
           },
           {
             "name": "白崇禧",
-            "role": "支持"
+            "role": "领兵宿卫"
           },
           {
             "name": "李宗仁",
-            "role": "支持"
+            "role": "以军功受封"
           }
         ],
         "opponents": [
           {
             "name": "汪精卫",
-            "role": "失败方"
+            "role": "上疏谏阻"
           }
         ],
         "affected": []
@@ -18579,21 +18578,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "张学良",
-            "role": "完成"
+            "role": "以军功受封"
           },
           {
             "name": "阎锡山",
-            "role": "支持"
+            "role": "亲预朝议"
           },
           {
             "name": "冯玉祥",
-            "role": "支持"
+            "role": "领兵宿卫"
           }
         ],
         "opponents": [],
@@ -18775,29 +18774,29 @@
         "leaders": [
           {
             "name": "张学良",
-            "role": "领导"
+            "role": "以兵柄预政"
           }
         ],
         "participants": [
           {
             "name": "杨虎城",
-            "role": "参与"
+            "role": "以军功受封"
           },
           {
             "name": "宋子文",
-            "role": "参与"
+            "role": "参预机要"
           }
         ],
         "opponents": [
           {
             "name": "何应钦",
-            "role": "反对"
+            "role": "举兵反抗"
           }
         ],
         "affected": [
           {
             "name": "蒋介石",
-            "role": "受影响"
+            "role": "受其波及"
           }
         ]
       },
@@ -18977,27 +18976,25 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "王世杰",
-            "role": "参与"
+            "role": "参预机要"
           },
           {
             "name": "张群",
-            "role": "参与"
+            "role": "奉诏执行"
           },
           {
             "name": "毛泽东",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           },
           {
             "name": "周恩来",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -19137,25 +19134,25 @@
         "leaders": [
           {
             "name": "陈独秀",
-            "role": "领导"
+            "role": "倡立学说"
           }
         ],
         "participants": [
           {
             "name": "胡适",
-            "role": "推动"
+            "role": "交游唱和"
           },
           {
             "name": "鲁迅",
-            "role": "参与"
+            "role": "编修文献"
           },
           {
             "name": "蔡元培",
-            "role": "支持"
+            "role": "交游唱和"
           },
           {
             "name": "李大钊",
-            "role": "参与"
+            "role": "从学论辩"
           }
         ],
         "opponents": [],
@@ -19332,28 +19329,28 @@
         "leaders": [
           {
             "name": "蔡元培",
-            "role": "领导"
+            "role": "领衔著作"
           }
         ],
         "participants": [
           {
             "name": "陈独秀",
-            "role": "参与"
+            "role": "从学论辩"
           },
           {
             "name": "胡适",
-            "role": "参与"
+            "role": "交游唱和"
           },
           {
             "name": "李大钊",
-            "role": "参与"
+            "role": "讲学论道"
           }
         ],
         "opponents": [],
         "affected": [
           {
             "name": "傅斯年",
-            "role": "受影响"
+            "role": "士林震动"
           }
         ]
       },
@@ -19534,29 +19531,29 @@
         "leaders": [
           {
             "name": "陈独秀",
-            "role": "领导"
+            "role": "倡立学说"
           }
         ],
         "participants": [
           {
             "name": "李大钊",
-            "role": "推动"
+            "role": "从学论辩"
           },
           {
             "name": "蔡元培",
-            "role": "支持"
+            "role": "交游唱和"
           },
           {
             "name": "胡适",
-            "role": "参与"
+            "role": "编修文献"
           },
           {
             "name": "鲁迅",
-            "role": "支持"
+            "role": "交游唱和"
           },
           {
             "name": "傅斯年",
-            "role": "参与"
+            "role": "编修文献"
           }
         ],
         "opponents": [],
@@ -19738,27 +19735,27 @@
         "leaders": [
           {
             "name": "顾颉刚",
-            "role": "领导"
+            "role": "领衔创作"
           }
         ],
         "participants": [
           {
             "name": "胡适",
-            "role": "支持"
+            "role": "唱和应制"
           },
           {
             "name": "傅斯年",
-            "role": "支持"
+            "role": "传习技艺"
           },
           {
             "name": "钱穆",
-            "role": "参与"
+            "role": "唱和应制"
           }
         ],
         "opponents": [
           {
             "name": "王国维",
-            "role": "反对"
+            "role": "斥为浮艳"
           }
         ],
         "affected": []
@@ -19931,20 +19928,19 @@
         "participants": [
           {
             "name": "李济",
-            "role": "完成"
+            "role": "记录成书"
           },
           {
             "name": "傅斯年",
-            "role": "推动"
+            "role": "记录成书"
           },
           {
             "name": "顾颉刚",
-            "role": "支持"
+            "role": "记录成书"
           },
           {
             "name": "董作宾",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -20070,21 +20066,21 @@
         "leaders": [
           {
             "name": "晏阳初",
-            "role": "领导"
+            "role": "倡立学说"
           }
         ],
         "participants": [
           {
             "name": "梁漱溟",
-            "role": "参与"
+            "role": "从学论辩"
           },
           {
             "name": "陶行知",
-            "role": "参与"
+            "role": "讲学论道"
           },
           {
             "name": "熊十力",
-            "role": "支持"
+            "role": "从学论辩"
           }
         ],
         "opponents": [],
@@ -20261,27 +20257,27 @@
         "leaders": [
           {
             "name": "鲁迅",
-            "role": "领导"
+            "role": "领衔创作"
           }
         ],
         "participants": [
           {
             "name": "茅盾",
-            "role": "参与"
+            "role": "唱和应制"
           },
           {
             "name": "郭沫若",
-            "role": "参与"
+            "role": "传习技艺"
           }
         ],
         "opponents": [
           {
             "name": "周作人",
-            "role": "反对"
+            "role": "斥为浮艳"
           },
           {
             "name": "林语堂",
-            "role": "反对"
+            "role": "斥为浮艳"
           }
         ],
         "affected": []
@@ -20457,21 +20453,19 @@
         "participants": [
           {
             "name": "梅兰芳",
-            "role": "完成"
+            "role": "唱和应制"
           },
           {
             "name": "胡适",
-            "role": "推动"
+            "role": "传习技艺"
           },
           {
             "name": "齐如山",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           },
           {
             "name": "张彭春",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -20582,26 +20576,23 @@
         "leaders": [
           {
             "name": "陈立夫",
-            "role": "领导",
-            "cross_dynasty": "待接入"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "王新命",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "胡适",
-            "role": "反对"
+            "role": "著文驳难"
           },
           {
             "name": "张东荪",
-            "role": "反对",
-            "cross_dynasty": "待接入"
+            "role": "敌方势力"
           }
         ],
         "affected": []
@@ -20713,29 +20704,29 @@
         "leaders": [
           {
             "name": "蔡元培",
-            "role": "领导"
+            "role": "主持营造"
           }
         ],
         "participants": [
           {
             "name": "傅斯年",
-            "role": "完成"
+            "role": "记录成书"
           },
           {
             "name": "李济",
-            "role": "参与"
+            "role": "记录成书"
           },
           {
             "name": "胡适",
-            "role": "支持"
+            "role": "记录成书"
           },
           {
             "name": "竺可桢",
-            "role": "参与"
+            "role": "实测校验"
           },
           {
             "name": "叶企孙",
-            "role": "参与"
+            "role": "创制器具"
           }
         ],
         "opponents": [],
@@ -20915,18 +20906,17 @@
         "leaders": [
           {
             "name": "范旭东",
-            "role": "领导"
+            "role": "督造工程"
           }
         ],
         "participants": [
           {
             "name": "侯德榜",
-            "role": "完成"
+            "role": "实测校验"
           },
           {
             "name": "李烛尘",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -21037,17 +21027,15 @@
         "participants": [
           {
             "name": "茅以升",
-            "role": "完成"
+            "role": "实测校验"
           },
           {
             "name": "曾养甫",
-            "role": "推动",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           },
           {
             "name": "罗英",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -21159,23 +21147,21 @@
         "participants": [
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "随使参议"
           },
           {
             "name": "王宠惠",
-            "role": "参与"
+            "role": "草拟国书"
           },
           {
             "name": "梁启超",
-            "role": "推动",
-            "cross_dynasty": "待接入"
+            "role": "随使论辩"
           }
         ],
         "opponents": [
           {
             "name": "陆征祥",
-            "role": "失败方",
-            "cross_dynasty": "待接入"
+            "role": "敌方势力"
           }
         ],
         "affected": []
@@ -21303,20 +21289,19 @@
         "participants": [
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "随使参议"
           },
           {
             "name": "王宠惠",
-            "role": "参与"
-          },
-          {
-            "name": "施肇基",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "草拟国书"
           },
           {
             "name": "蔡元培",
-            "role": "支持"
+            "role": "随使同行"
+          },
+          {
+            "name": "施肇基",
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -21449,22 +21434,21 @@
         "leaders": [
           {
             "name": "顾维钧",
-            "role": "领导"
+            "role": "主持谈判"
           }
         ],
         "participants": [
           {
             "name": "王宠惠",
-            "role": "参与"
+            "role": "随使参议"
           },
           {
             "name": "王世杰",
-            "role": "参与"
+            "role": "草拟国书"
           },
           {
             "name": "张东荪",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -21605,21 +21589,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "王宠惠",
-            "role": "完成"
+            "role": "随使参议"
           },
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "草拟国书"
           },
           {
             "name": "宋子文",
-            "role": "支持"
+            "role": "随使参议"
           }
         ],
         "opponents": [],
@@ -21784,21 +21768,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "王宠惠",
-            "role": "完成"
+            "role": "随使参议"
           },
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "草拟国书"
           },
           {
             "name": "宋子文",
-            "role": "推动"
+            "role": "随使参议"
           }
         ],
         "opponents": [],
@@ -21958,21 +21942,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "宋子文",
-            "role": "参与"
+            "role": "随使参议"
           },
           {
             "name": "王宠惠",
-            "role": "参与"
+            "role": "草拟国书"
           },
           {
             "name": "顾维钧",
-            "role": "参与"
+            "role": "随使参议"
           }
         ],
         "opponents": [],
@@ -22132,21 +22116,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "诏令推行"
           }
         ],
         "participants": [
           {
             "name": "宋子文",
-            "role": "完成"
+            "role": "督办执行"
           },
           {
             "name": "孔祥熙",
-            "role": "参与"
+            "role": "核查账籍"
           },
           {
             "name": "王宠惠",
-            "role": "支持"
+            "role": "督办执行"
           }
         ],
         "opponents": [],
@@ -22302,17 +22286,17 @@
         "leaders": [
           {
             "name": "宋子文",
-            "role": "领导"
+            "role": "主持推行"
           }
         ],
         "participants": [
           {
             "name": "孔祥熙",
-            "role": "完成"
+            "role": "督办执行"
           },
           {
             "name": "蒋介石",
-            "role": "支持"
+            "role": "督办执行"
           }
         ],
         "opponents": [],
@@ -22461,22 +22445,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "诏令推行"
           }
         ],
         "participants": [
           {
             "name": "宋子文",
-            "role": "推动"
+            "role": "督办执行"
           },
           {
             "name": "孔祥熙",
-            "role": "参与"
+            "role": "核查账籍"
           },
           {
             "name": "翁文灏",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -22625,23 +22608,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "诏令推行"
           }
         ],
         "participants": [
           {
-            "name": "翁文灏",
-            "role": "完成",
-            "cross_dynasty": "待接入"
+            "name": "宋子文",
+            "role": "督办执行"
           },
           {
-            "name": "宋子文",
-            "role": "支持"
+            "name": "翁文灏",
+            "role": "随行众人"
           },
           {
             "name": "黄汲清",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -22766,22 +22747,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "下诏赈济"
           }
         ],
         "participants": [
           {
             "name": "宋子文",
-            "role": "完成"
+            "role": "督办赈务"
           },
           {
             "name": "孔祥熙",
-            "role": "参与"
+            "role": "开仓放粮"
           },
           {
             "name": "杜月笙",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -22930,23 +22910,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "下诏赈济"
           }
         ],
         "participants": [
           {
-            "name": "蒋在珍",
-            "role": "完成",
-            "cross_dynasty": "待接入"
+            "name": "程潜",
+            "role": "督兵救灾"
           },
           {
-            "name": "程潜",
-            "role": "参与"
+            "name": "蒋在珍",
+            "role": "随行众人"
           },
           {
             "name": "陈果夫",
-            "role": "推动",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],
@@ -23071,24 +23049,21 @@
         "leaders": [
           {
             "name": "蒋介石",
-            "role": "领导"
+            "role": "下诏赈济"
           }
         ],
         "participants": [
           {
             "name": "张钫",
-            "role": "完成",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           },
           {
             "name": "李培基",
-            "role": "参与",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           },
           {
             "name": "白修德",
-            "role": "推动",
-            "cross_dynasty": "待接入"
+            "role": "随行众人"
           }
         ],
         "opponents": [],

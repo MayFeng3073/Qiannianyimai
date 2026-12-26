@@ -17651,29 +17651,29 @@
         "leaders": [
           {
             "name": "周平王",
-            "role": "主导者"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "秦襄公",
-            "role": "护驾东迁"
+            "role": "亲预朝议"
           },
           {
             "name": "郑庄公",
-            "role": "诸侯拥戴"
+            "role": "亲预朝议"
           }
         ],
         "opponents": [
           {
             "name": "申侯",
-            "role": "引戎破京"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "周幽王",
-            "role": "身死国破"
+            "role": "受其波及"
           }
         ]
       },
@@ -17779,37 +17779,37 @@
         "leaders": [
           {
             "name": "郑庄公",
-            "role": "胜利方"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "祭仲",
-            "role": "郑国谋臣"
+            "role": "随军谋议"
           },
           {
             "name": "祝聃",
-            "role": "射王中肩"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "周桓王",
-            "role": "失败方"
+            "role": "敌方势力"
           },
           {
             "name": "蔡侯",
-            "role": "联军将领"
+            "role": "敌方势力"
           },
           {
             "name": "卫侯",
-            "role": "联军将领"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "周王室",
-            "role": "威望尽失"
+            "role": "受其波及"
           }
         ]
       },
@@ -17931,45 +17931,45 @@
         "leaders": [
           {
             "name": "齐桓公",
-            "role": "明君"
+            "role": "主持朝政"
           },
           {
             "name": "管仲",
-            "role": "改革主持者"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "鲍叔牙",
-            "role": "荐贤之功"
+            "role": "参预机要"
           },
           {
             "name": "高傒",
-            "role": "拥立有功"
+            "role": "奉诏执行"
           },
           {
             "name": "隰朋",
-            "role": "辅政大臣"
+            "role": "附议朝议"
           }
         ],
         "opponents": [
           {
             "name": "公子小白",
-            "role": "争位失败者"
+            "role": "朝议相争"
           },
           {
             "name": "公子纠",
-            "role": "争位失败者"
+            "role": "上疏谏阻"
           }
         ],
         "affected": [
           {
             "name": "国氏",
-            "role": "传统世卿受冲击"
+            "role": "遭贬外放"
           },
           {
             "name": "宁戚",
-            "role": "布衣得用"
+            "role": "遭贬外放"
           }
         ]
       },
@@ -18129,37 +18129,37 @@
         "leaders": [
           {
             "name": "齐桓公",
-            "role": "联军统帅"
+            "role": "主持朝政"
           },
           {
             "name": "管仲",
-            "role": "谋划师"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "鲍叔牙",
-            "role": "联军将领"
+            "role": "参预机要"
           },
           {
             "name": "申生",
-            "role": "参战诸侯"
+            "role": "亲预朝议"
           }
         ],
         "opponents": [
           {
             "name": "楚成王",
-            "role": "楚国君主"
+            "role": "朝议相争"
           },
           {
             "name": "屈完",
-            "role": "楚国使者"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "楚昭王",
-            "role": "楚国后继君主"
+            "role": "受其波及"
           }
         ]
       },
@@ -18291,33 +18291,33 @@
         "leaders": [
           {
             "name": "齐桓公",
-            "role": "盟主"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "管仲",
-            "role": "辅弼盟主"
+            "role": "随使参议"
           },
           {
             "name": "晋献公",
-            "role": "与会诸侯"
+            "role": "亲与会盟"
           },
           {
             "name": "宋襄公",
-            "role": "与会诸侯"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "周襄王",
-            "role": "名义天子"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "宰孔",
-            "role": "天子使者"
+            "role": "受其波及"
           }
         ]
       },
@@ -18449,41 +18449,41 @@
         "leaders": [
           {
             "name": "晋文公",
-            "role": "归国即位"
+            "role": "事迹主角"
           },
           {
             "name": "狐偃",
-            "role": "流亡重臣"
+            "role": "事迹主角"
           },
           {
             "name": "赵衰",
-            "role": "流亡重臣"
+            "role": "史传主人"
           }
         ],
         "participants": [
           {
             "name": "狐突",
-            "role": "晋国旧臣"
+            "role": "同僚相与"
           },
           {
             "name": "秦穆公",
-            "role": "出兵送归"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "郤芮",
-            "role": "反对派大夫"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "晋惠公（夷吾）",
-            "role": "被取代之君"
+            "role": "受其影响"
           },
           {
             "name": "晋怀公",
-            "role": "被废之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -18638,33 +18638,33 @@
         "leaders": [
           {
             "name": "晋文公",
-            "role": "封赏之主"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "狐偃",
-            "role": "受赏之臣"
+            "role": "同僚相与"
           },
           {
             "name": "介母",
-            "role": "随隐之母"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "晋惠公（夷吾）",
-            "role": "前朝旧主"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "介之推",
-            "role": "功成身退"
+            "role": "受其影响"
           },
           {
             "name": "狐突",
-            "role": "忠义之臣"
+            "role": "受其影响"
           }
         ]
       },
@@ -18782,37 +18782,37 @@
         "leaders": [
           {
             "name": "晋文公",
-            "role": "晋军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "先轸",
-            "role": "晋军主将"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "狐毛",
-            "role": "晋军上军将"
+            "role": "领兵参战"
           },
           {
             "name": "魏犨",
-            "role": "晋军将领"
+            "role": "率部参战"
           }
         ],
         "opponents": [
           {
             "name": "子玉",
-            "role": "楚军主将"
+            "role": "领兵拒战"
           },
           {
             "name": "楚成王",
-            "role": "楚国君主"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "宋襄公",
-            "role": "受援诸侯"
+            "role": "受其波及"
           }
         ]
       },
@@ -18979,41 +18979,41 @@
         "leaders": [
           {
             "name": "晋襄公",
-            "role": "晋军决策者"
+            "role": "决策出兵"
           },
           {
             "name": "先轸",
-            "role": "晋军主将"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "孟明视",
-            "role": "秦军主帅"
+            "role": "领兵参战"
           },
           {
             "name": "西乞术",
-            "role": "秦军将领"
+            "role": "率部参战"
           },
           {
             "name": "白乙丙",
-            "role": "秦军将领"
+            "role": "随军征战"
           }
         ],
         "opponents": [
           {
             "name": "秦穆公",
-            "role": "秦军后援"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "晋文公",
-            "role": "新丧之君"
+            "role": "受战乱波及"
           },
           {
             "name": "秦康公",
-            "role": "秦晋交恶后继者"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -19119,29 +19119,29 @@
         "leaders": [
           {
             "name": "赵穿",
-            "role": "弑君者"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "赵盾",
-            "role": "执政大夫"
+            "role": "参预机要"
           },
           {
             "name": "公孙杵臼",
-            "role": "赵氏家臣"
+            "role": "参预其事"
           }
         ],
         "opponents": [
           {
             "name": "屠岸贾",
-            "role": "灵公宠臣"
+            "role": "上疏谏阻"
           }
         ],
         "affected": [
           {
             "name": "晋灵公",
-            "role": "被弑之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -19241,29 +19241,29 @@
         "leaders": [
           {
             "name": "董狐",
-            "role": "晋国史官"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "赵穿",
-            "role": "弑君当事人"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "赵盾",
-            "role": "被书之执政"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
-            "name": "晋灵公",
-            "role": "被弑之君"
+            "name": "孔子",
+            "role": "受其影响"
           },
           {
-            "name": "孔子",
-            "role": "后世评点者"
+            "name": "晋灵公",
+            "role": "受其波及"
           }
         ]
       },
@@ -19361,29 +19361,29 @@
         "leaders": [
           {
             "name": "楚庄王",
-            "role": "问鼎之主"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "伍举",
-            "role": "楚国大臣"
+            "role": "同僚相与"
           },
           {
             "name": "王孙满",
-            "role": "周室应答者"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "楚灵王",
-            "role": "后世效仿者"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "周定王",
-            "role": "周室天子"
+            "role": "受其波及"
           }
         ]
       },
@@ -19495,37 +19495,37 @@
         "leaders": [
           {
             "name": "楚庄王",
-            "role": "楚军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "荀林父",
-            "role": "晋军主帅"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "子反",
-            "role": "楚军将领"
+            "role": "领兵参战"
           },
           {
             "name": "荀首",
-            "role": "晋军将领"
+            "role": "随军谋议"
           }
         ],
         "opponents": [
           {
             "name": "楚共王",
-            "role": "楚庄王后继者"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "荀罃",
-            "role": "被俘晋将"
+            "role": "受其波及"
           },
           {
             "name": "郑襄公",
-            "role": "被围之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -19682,37 +19682,37 @@
         "leaders": [
           {
             "name": "郤克",
-            "role": "晋军主帅"
+            "role": "统帅全军"
           },
           {
             "name": "晋景公",
-            "role": "晋国君主"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "郤缺",
-            "role": "晋国大臣"
+            "role": "随军谋议"
           },
           {
             "name": "栾书",
-            "role": "晋军将领"
+            "role": "督运粮饷"
           }
         ],
         "opponents": [
           {
             "name": "齐庄公",
-            "role": "齐国君主"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
-            "name": "齐顷公",
-            "role": "战败之君"
+            "name": "晏婴",
+            "role": "受战乱波及"
           },
           {
-            "name": "晏婴",
-            "role": "战后之臣"
+            "name": "齐顷公",
+            "role": "受其波及"
           }
         ]
       },
@@ -19829,33 +19829,33 @@
         "leaders": [
           {
             "name": "士会（范武子）",
-            "role": "归国执政"
+            "role": "事迹主角"
           },
           {
             "name": "晋景公",
-            "role": "晋国君主"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "荀林父",
-            "role": "晋国执政"
+            "role": "同僚相与"
           },
           {
             "name": "郤缺",
-            "role": "促归之臣"
+            "role": "同僚相与"
           }
         ],
         "opponents": [
           {
             "name": "秦康公",
-            "role": "秦国之主"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "士燮",
-            "role": "范氏后继者"
+            "role": "受其波及"
           }
         ]
       },
@@ -19967,37 +19967,37 @@
         "leaders": [
           {
             "name": "晋厉公",
-            "role": "晋军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "栾书",
-            "role": "晋军主将"
+            "role": "居中调度"
           }
         ],
         "participants": [
           {
             "name": "士会（范武子）",
-            "role": "晋国执政"
+            "role": "随军谋议"
           },
           {
             "name": "郤至",
-            "role": "晋军将领"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "楚共王",
-            "role": "楚军统帅"
+            "role": "敌对一方"
           },
           {
             "name": "子反",
-            "role": "楚军主将"
+            "role": "领兵拒战"
           }
         ],
         "affected": [
           {
             "name": "郑成公",
-            "role": "受争之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -20122,29 +20122,29 @@
         "leaders": [
           {
             "name": "栾书",
-            "role": "政变主谋"
+            "role": "主持改革"
           },
           {
             "name": "荀偃",
-            "role": "政变同谋"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "晋悼公",
-            "role": "新立之君"
+            "role": "亲预朝议"
           }
         ],
         "opponents": [
           {
             "name": "晋厉公",
-            "role": "被弑之君"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "郤至",
-            "role": "遭灭之卿"
+            "role": "受其波及"
           }
         ]
       },
@@ -20285,33 +20285,33 @@
         "leaders": [
           {
             "name": "晋悼公",
-            "role": "中兴之君"
+            "role": "主持朝政"
           }
         ],
         "participants": [
           {
             "name": "魏绛",
-            "role": "和戎之臣"
+            "role": "参预机要"
           },
           {
             "name": "士会（范武子）",
-            "role": "执政贤臣"
+            "role": "奉诏执行"
           },
           {
             "name": "韩厥",
-            "role": "执政贤臣"
+            "role": "附议朝议"
           }
         ],
         "opponents": [
           {
             "name": "楚共王",
-            "role": "争霸对手"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "郑成公",
-            "role": "摇摆诸侯"
+            "role": "受其波及"
           }
         ]
       },
@@ -20451,33 +20451,33 @@
         "leaders": [
           {
             "name": "魏绛",
-            "role": "和戎倡导者"
+            "role": "主持谈判"
           },
           {
             "name": "晋悼公",
-            "role": "采纳之君"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "魏犨",
-            "role": "魏氏先祖"
+            "role": "随行使卫"
           },
           {
             "name": "韩厥",
-            "role": "执政贤臣"
+            "role": "随使参议"
           }
         ],
         "opponents": [
           {
             "name": "戎族首领",
-            "role": "和谈对象"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "诸戎",
-            "role": "结好之族"
+            "role": "受其波及"
           }
         ]
       },
@@ -20602,34 +20602,34 @@
       "person_groups": {
         "leaders": [
           {
-            "name": "向戌",
-            "role": "弭兵倡导者"
+            "name": "晋悼公",
+            "role": "主持会盟"
           },
           {
-            "name": "晋悼公",
-            "role": "晋国代表"
+            "name": "向戌",
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "楚康王",
-            "role": "楚国代表"
+            "role": "亲与会盟"
           },
           {
             "name": "赵武",
-            "role": "晋国执政"
+            "role": "随使参议"
           }
         ],
         "opponents": [
           {
             "name": "伯州犁",
-            "role": "楚国大臣"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "子产",
-            "role": "郑国执政"
+            "role": "受盟约波及"
           }
         ]
       },
@@ -20739,37 +20739,37 @@
         "leaders": [
           {
             "name": "韩厥",
-            "role": "六卿代表"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "赵盾",
-            "role": "赵氏代表"
+            "role": "参预机要"
           },
           {
             "name": "栾书",
-            "role": "栾氏代表"
+            "role": "奉诏执行"
           },
           {
             "name": "魏绛",
-            "role": "魏氏代表"
+            "role": "附议朝议"
           }
         ],
         "opponents": [
           {
             "name": "晋厉公",
-            "role": "削卿之君"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "晋悼公",
-            "role": "国势之君"
+            "role": "受其波及"
           },
           {
             "name": "晋定公",
-            "role": "后期之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -20886,37 +20886,37 @@
         "leaders": [
           {
             "name": "公子光",
-            "role": "即位之主"
+            "role": "主持朝政"
           },
           {
             "name": "专诸",
-            "role": "行刺之臣"
+            "role": "以兵柄预政"
           }
         ],
         "participants": [
           {
             "name": "伍员",
-            "role": "辅佐之臣"
+            "role": "以军功受封"
           },
           {
             "name": "被离",
-            "role": "相士"
+            "role": "参预机要"
           }
         ],
         "opponents": [
           {
             "name": "吴王僚",
-            "role": "被弑之君"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "吴王余昧",
-            "role": "前任之君"
+            "role": "受其波及"
           },
           {
             "name": "庆忌",
-            "role": "僚之遗嗣"
+            "role": "受其波及"
           }
         ]
       },
@@ -21035,37 +21035,37 @@
         "leaders": [
           {
             "name": "公子光",
-            "role": "政变主谋"
+            "role": "事迹主角"
           },
           {
             "name": "伍员",
-            "role": "举荐专诸"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "专诸",
-            "role": "行刺刺客"
+            "role": "同僚相与"
           },
           {
             "name": "被离",
-            "role": "识人之士"
+            "role": "同僚相与"
           }
         ],
         "opponents": [
           {
             "name": "吴王僚",
-            "role": "被刺之君"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "吴王余昧",
-            "role": "继承次序"
+            "role": "受其影响"
           },
           {
             "name": "庆忌",
-            "role": "僚之遗嗣"
+            "role": "受其波及"
           }
         ]
       },
@@ -21196,41 +21196,41 @@
         "leaders": [
           {
             "name": "公子光",
-            "role": "吴军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "孙武",
-            "role": "吴军主将"
+            "role": "统帅全军"
           },
           {
             "name": "伍员",
-            "role": "吴军谋主"
+            "role": "坐镇中军"
           }
         ],
         "participants": [
           {
             "name": "夫概",
-            "role": "吴军先锋"
+            "role": "领兵参战"
           },
           {
             "name": "养由基",
-            "role": "楚军勇将"
+            "role": "率部参战"
           }
         ],
         "opponents": [
           {
             "name": "楚昭王",
-            "role": "楚国之君"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "楚平王",
-            "role": "楚政之弊"
+            "role": "受战乱波及"
           },
           {
             "name": "令尹子常",
-            "role": "楚军主帅"
+            "role": "受其波及"
           }
         ]
       },
@@ -21372,37 +21372,37 @@
         "leaders": [
           {
             "name": "公子光",
-            "role": "吴军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "伍员",
-            "role": "灭楚谋主"
+            "role": "统帅全军"
           }
         ],
         "participants": [
           {
             "name": "孙武",
-            "role": "吴军主将"
+            "role": "领兵参战"
           },
           {
             "name": "伯嚭",
-            "role": "吴国大臣"
+            "role": "随军谋议"
           }
         ],
         "opponents": [
           {
             "name": "楚昭王",
-            "role": "逃亡之君"
+            "role": "敌对一方"
           },
           {
             "name": "楚平王",
-            "role": "被鞭之君"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "申包胥",
-            "role": "求援之臣"
+            "role": "受其波及"
           }
         ]
       },
@@ -21530,41 +21530,41 @@
         "leaders": [
           {
             "name": "伍员",
-            "role": "复仇主角"
+            "role": "事迹主角"
           },
           {
             "name": "公子光",
-            "role": "助仇之君"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "孙武",
-            "role": "伐楚主将"
+            "role": "同僚相与"
           },
           {
             "name": "伍举",
-            "role": "伍氏先祖"
+            "role": "同僚相与"
           }
         ],
         "opponents": [
           {
             "name": "楚平王",
-            "role": "被鞭之君"
+            "role": "政见相左"
           },
           {
             "name": "费无极",
-            "role": "谗佞之臣"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "楚昭王",
-            "role": "逃亡之君"
+            "role": "受其影响"
           },
           {
             "name": "申包胥",
-            "role": "复国志士"
+            "role": "受其波及"
           }
         ]
       },
@@ -21682,29 +21682,29 @@
         "leaders": [
           {
             "name": "申包胥",
-            "role": "乞师之臣"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "秦哀公",
-            "role": "出兵之君"
+            "role": "同僚相与"
           },
           {
             "name": "楚昭王",
-            "role": "待救之君"
+            "role": "师友往还"
           }
         ],
         "opponents": [
           {
             "name": "公子光",
-            "role": "吴军统帅"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "伍员",
-            "role": "楚之旧交"
+            "role": "受其影响"
           }
         ]
       },
@@ -21829,37 +21829,37 @@
         "leaders": [
           {
             "name": "楚昭王",
-            "role": "复国之君"
+            "role": "主持朝政"
           },
           {
             "name": "申包胥",
-            "role": "乞师复国"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "秦哀公",
-            "role": "出兵救楚"
+            "role": "亲预朝议"
           },
           {
             "name": "子西",
-            "role": "楚军主将"
+            "role": "参预机要"
           }
         ],
         "opponents": [
           {
             "name": "公子光",
-            "role": "吴军统帅"
+            "role": "朝议相争"
           },
           {
             "name": "夫概",
-            "role": "吴军将领"
+            "role": "举兵反抗"
           }
         ],
         "affected": [
           {
             "name": "伍员",
-            "role": "伐楚之臣"
+            "role": "受其波及"
           }
         ]
       },
@@ -21976,33 +21976,33 @@
         "leaders": [
           {
             "name": "公子光",
-            "role": "吴军统帅"
+            "role": "决策出兵"
           },
           {
             "name": "越王允常",
-            "role": "越国君主"
+            "role": "调度诸军"
           }
         ],
         "participants": [
           {
             "name": "灵姑浮",
-            "role": "越军将领"
+            "role": "领兵参战"
           },
           {
             "name": "夫差",
-            "role": "吴国太子"
+            "role": "统兵参战"
           }
         ],
         "opponents": [
           {
             "name": "勾践",
-            "role": "越国后继之君"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "阖闾",
-            "role": "伤重而薨"
+            "role": "受其波及"
           }
         ]
       },
@@ -22122,33 +22122,33 @@
         "leaders": [
           {
             "name": "夫差",
-            "role": "吴军统帅"
+            "role": "决策出兵"
           }
         ],
         "participants": [
           {
             "name": "范蠡",
-            "role": "越国谋臣"
+            "role": "随军谋议"
           },
           {
             "name": "文种",
-            "role": "越国谋臣"
+            "role": "督运粮饷"
           }
         ],
         "opponents": [
           {
             "name": "越王勾践",
-            "role": "战败之君"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "伍员",
-            "role": "主战之臣"
+            "role": "受战乱波及"
           },
           {
             "name": "伯嚭",
-            "role": "受赂之臣"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -22308,41 +22308,41 @@
         "leaders": [
           {
             "name": "越王勾践",
-            "role": "复国明君"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "范蠡",
-            "role": "治国谋臣"
+            "role": "同僚相与"
           },
           {
             "name": "文种",
-            "role": "治国谋臣"
+            "role": "师友往还"
           },
           {
             "name": "西施",
-            "role": "美人计主角"
+            "role": "同僚相与"
           }
         ],
         "opponents": [
           {
             "name": "夫差",
-            "role": "吴国之君"
+            "role": "政见相左"
           },
           {
             "name": "伍员",
-            "role": "吴国忠臣"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "计然",
-            "role": "经济谋士"
+            "role": "受其影响"
           },
           {
             "name": "郑旦",
-            "role": "献美之女"
+            "role": "受其影响"
           }
         ]
       },
@@ -22491,33 +22491,33 @@
         "leaders": [
           {
             "name": "夫差",
-            "role": "争盟之主"
+            "role": "主持会盟"
           }
         ],
         "participants": [
           {
             "name": "越王勾践",
-            "role": "后方之敌"
+            "role": "亲与会盟"
           },
           {
             "name": "晋定公",
-            "role": "争盟对手"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "伍员",
-            "role": "谏阻之臣"
+            "role": "持异议"
           }
         ],
         "affected": [
           {
             "name": "范蠡",
-            "role": "乘虚之谋"
+            "role": "受盟约波及"
           },
           {
             "name": "文种",
-            "role": "乘虚之谋"
+            "role": "边境受扰"
           }
         ]
       },
@@ -22653,41 +22653,41 @@
         "leaders": [
           {
             "name": "越王勾践",
-            "role": "灭吴之君"
+            "role": "决策出兵"
           },
           {
             "name": "文种",
-            "role": "越军谋主"
+            "role": "居中调度"
           }
         ],
         "participants": [
           {
             "name": "范蠡",
-            "role": "越军主将"
+            "role": "随军谋议"
           },
           {
             "name": "计然",
-            "role": "后勤谋士"
+            "role": "随军参议"
           }
         ],
         "opponents": [
           {
             "name": "夫差",
-            "role": "吴国末君"
+            "role": "敌对一方"
           },
           {
             "name": "太宰嚭",
-            "role": "吴国权臣"
+            "role": "敌对一方"
           }
         ],
         "affected": [
           {
             "name": "伍员",
-            "role": "含冤忠臣"
+            "role": "受战乱波及"
           },
           {
             "name": "公孙雄",
-            "role": "吴国使者"
+            "role": "受战乱波及"
           }
         ]
       },
@@ -22832,33 +22832,33 @@
         "leaders": [
           {
             "name": "赵襄子",
-            "role": "赵氏之主"
+            "role": "主事一方"
           },
           {
             "name": "智伯瑶",
-            "role": "智氏之主"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "韩康子",
-            "role": "韩氏之主"
+            "role": "随行众人"
           },
           {
             "name": "魏桓子",
-            "role": "魏氏之主"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "晋出公",
-            "role": "被架空之君"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "晋哀公",
-            "role": "傀儡之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -22968,33 +22968,33 @@
         "leaders": [
           {
             "name": "赵襄子",
-            "role": "反攻主谋"
+            "role": "主事一方"
           },
           {
             "name": "韩康子",
-            "role": "倒戈之盟"
+            "role": "主事一方"
           },
           {
             "name": "魏桓子",
-            "role": "倒戈之盟"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "智伯瑶",
-            "role": "智氏之主"
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "晋出公",
-            "role": "旁观之君"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "智果",
-            "role": "智氏族人"
+            "role": "受其波及"
           }
         ]
       },
@@ -23106,37 +23106,37 @@
         "leaders": [
           {
             "name": "赵襄子",
-            "role": "赵氏之主"
+            "role": "主事一方"
           },
           {
             "name": "韩康子",
-            "role": "韩氏之主"
+            "role": "主事一方"
           },
           {
             "name": "魏桓子",
-            "role": "魏氏之主"
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
-            "name": "周威烈王",
-            "role": "册封天子"
+            "name": "晋悼公",
+            "role": "亲预朝议"
           },
           {
-            "name": "晋悼公",
-            "role": "历史背景人物"
+            "name": "周威烈王",
+            "role": "随行众人"
           }
         ],
         "opponents": [
           {
             "name": "晋幽公",
-            "role": "名存实亡之君"
+            "role": "敌方势力"
           }
         ],
         "affected": [
           {
             "name": "晋烈公",
-            "role": "末代余君"
+            "role": "受其波及"
           }
         ]
       },
@@ -23250,45 +23250,45 @@
         "leaders": [
           {
             "name": "季孙氏（季平子）",
-            "role": "三桓之首"
+            "role": "主持改革"
           },
           {
             "name": "叔孙氏（叔孙穆子）",
-            "role": "三桓之一"
+            "role": "决策推行"
           },
           {
             "name": "孟献子",
-            "role": "三桓之一"
+            "role": "主持改革"
           }
         ],
         "participants": [
           {
             "name": "季武子",
-            "role": "季氏前代"
+            "role": "参预机要"
           },
           {
             "name": "季孙宿",
-            "role": "季氏代表"
+            "role": "奉诏执行"
           },
           {
             "name": "叔孙豹",
-            "role": "叔孙氏代表"
+            "role": "附议朝议"
           }
         ],
         "opponents": [
           {
             "name": "鲁昭公",
-            "role": "被逐之君"
+            "role": "朝议相争"
           }
         ],
         "affected": [
           {
             "name": "鲁定公",
-            "role": "受制之君"
+            "role": "受其波及"
           },
           {
             "name": "鲁哀公",
-            "role": "受制之君"
+            "role": "受其波及"
           }
         ]
       },
@@ -23420,41 +23420,41 @@
         "leaders": [
           {
             "name": "孔子",
-            "role": "周游主持者"
+            "role": "事迹主角"
           }
         ],
         "participants": [
           {
             "name": "子路",
-            "role": "随行弟子"
+            "role": "同僚相与"
           },
           {
             "name": "子贡",
-            "role": "随行弟子"
+            "role": "同僚相与"
           },
           {
             "name": "颜回",
-            "role": "随行弟子"
+            "role": "师友往还"
           },
           {
             "name": "冉有",
-            "role": "随行弟子"
+            "role": "师友往还"
           }
         ],
         "opponents": [
           {
             "name": "鲁定公",
-            "role": "鲁国之君"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "子夏",
-            "role": "随行弟子"
+            "role": "受其影响"
           },
           {
             "name": "子游",
-            "role": "随行弟子"
+            "role": "门生故吏"
           }
         ]
       },
@@ -23608,42 +23608,42 @@
       "person_groups": {
         "leaders": [
           {
-            "name": "季札",
-            "role": "让国之贤"
+            "name": "吴王寿梦",
+            "role": "事迹主角"
           },
           {
-            "name": "吴王寿梦",
-            "role": "欲传之君"
+            "name": "季札",
+            "role": "主事一方"
           }
         ],
         "participants": [
           {
             "name": "吴王诸樊",
-            "role": "依次继位"
+            "role": "同僚相与"
           },
           {
             "name": "吴王余祭",
-            "role": "依次继位"
+            "role": "师友往还"
           },
           {
             "name": "吴王余昧",
-            "role": "依次继位"
+            "role": "同僚相与"
           }
         ],
         "opponents": [
           {
             "name": "吴王僚",
-            "role": "继位之君"
+            "role": "政见相左"
           }
         ],
         "affected": [
           {
             "name": "公子光",
-            "role": "阖闾之父系"
+            "role": "受其影响"
           },
           {
             "name": "吴太伯",
-            "role": "让国先贤"
+            "role": "门生故吏"
           }
         ]
       },
